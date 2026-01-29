@@ -1,0 +1,61 @@
+{
+  "initial_prompts": [
+    "You are a medical expert. Analyze the patient symptoms and provide the most likely diagnosis from the available disease categories. Use the provided knowledge graph information as supporting evidence. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes.",
+    "As a doctor, review the patient note and identify the primary diagnosis from the available disease categories. Consider the knowledge graph paths as additional context. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes.",
+    "Diagnose the patient based on their symptoms. The knowledge graph information may help confirm your diagnosis. Select only from these diseases: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes.",
+    "Provide a medical diagnosis for this patient from the specified disease categories. Use both the symptom description and any relevant knowledge graph information. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes."
+  ],
+  "all_generated_prompts": [
+    "You are a medical expert. Based on patient symptoms, provide the most likely diagnosis from the available disease categories. Use the provided knowledge graph information as supporting evidence. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma,",
+    "You are a medical expert. Based on patient symptoms, provide the most likely diagnosis from the available disease categories. Use the provided knowledge graph information as supporting evidence. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma.",
+    "You are a medical expert. Based on patient symptoms, provide the most likely diagnosis from the available disease categories. Use the provided knowledge graph information as supporting evidence. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma.",
+    "You are a medical expert. Based on patient symptoms, provide the most likely diagnosis from the available disease categories. Use the provided knowledge graph information as supporting evidence. Choose from the following diseases: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asth",
+    "Thank you for the feedback, we have revised our medical diagnosis prompt as per your recommendations. The new prompt is as follows :\"Diagnose the patient by choosing from the following conditions: Dengue, Typhoid, Acute Pneumonia, Chickenpox, Impetigo, Psoriasis, Varicose Veins, Drug reaction, Gastroesophageal reflux disease, Hypertension, Bronchial Asthma, Migr",
+    "Please provide a more specific prompt that clearly states the patient's demographics, symptoms, and relevant medical history to ensure accurate diagnoses from the physicians. For example, \"A 27-year-old male presents with a 3-day history of fever, joint pain, and a sore throat. He has taken NSAIDs but has not seen improvement. Please diagnose this patient with the most likely diagnosis for his symptoms.",
+    "Please provide a more specific prompt that clearly states the patient's demographics, symptoms, and relevant medical history to ensure accurate diagnoses from the physicians. For example, \"A 35-year-old male presents with a 3-day history of fever, joint pain, and a sore throat. He has taken NSAIDs but has not seen improvement. Please diagnose this patient with the most likely diagnosis for his symptoms.",
+    "A 35-year-old male presents with a 3-day history of fever, joint pain, and a sore throat. He has taken NSAIDs but has not seen improvement. He was vaccinated for COVID-19 6 months ago. He has a history of mild hypertension. Please provide the most likely diagnosis for his symptoms.",
+    "Thank you for using our medical knowledge graph to train a model for medical diagnosis. I have reviewed the diagnostic prompt you provided, and I have some suggestions for improving the prompt in the future. Overall, the prompt is clear and easy to understand, but there are a few improvements that can be made to ensure that the model is focused on the correct diseases. Here are some suggestions for improving the prompt:",
+    "Thank you for using our medical knowledge graph to train a model for medical diagnosis. I have reviewed the diagnostic prompt you provided, and I have some suggestions for improving the prompt in the future. Overall, the prompt is clear and easy to understand, but there are a few improvements that can be made to ensure that the model is focused on the correct diseases. Here are some suggestions for improving the prompt:",
+    "Thank you for using our medical knowledge graph to train a model for medical diagnosis. I have reviewed the diagnostic prompt you provided, and I have some suggestions for improving the prompt in the future. Overall, the prompt is clear and easy to understand, but there are a few improvements that can be made to ensure that the model is focused on the correct diseases. Firstly, the prompts should be specific and provide enough information for the model to make an accurate diagnosis. For example, the current prompt",
+    "Thank you for submitting your training prompt to our medical knowledge graph. I have carefully reviewed the prompt and made some suggestions for improving it. Overall, the prompt is clear and easy to understand, but there are a few areas that can be improved to ensure that the model focuses on the correct diseases.",
+    "Provide a medical diagnosis for this patient from the specified disease categories. Use both the symptom description and any relevant knowledge graph information. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes.",
+    "Provide a medical diagnosis for this patient from the specified disease categories. Use both the symptom description and any relevant knowledge graph information. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes.",
+    "Provide a medical diagnosis for this patient from the specified disease categories. Use both the symptom description and any relevant knowledge graph information. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes.",
+    "Provide a medical diagnosis for this patient from the specified disease categories. Use both the symptom description and any relevant knowledge graph information. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes."
+  ],
+  "selected_best_prompts": [
+    "Provide a medical diagnosis for this patient from the specified disease categories. Use both the symptom description and any relevant knowledge graph information. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes.",
+    "Thank you for using our medical knowledge graph to train a model for medical diagnosis. I have reviewed the diagnostic prompt you provided, and I have some suggestions for improving the prompt in the future. Overall, the prompt is clear and easy to understand, but there are a few improvements that can be made to ensure that the model is focused on the correct diseases. Here are some suggestions for improving the prompt:",
+    "You are a medical expert. Based on patient symptoms, provide the most likely diagnosis from the available disease categories. Use the provided knowledge graph information as supporting evidence. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma,",
+    "Thank you for using our medical knowledge graph to train a model for medical diagnosis. I have reviewed the diagnostic prompt you provided, and I have some suggestions for improving the prompt in the future. Overall, the prompt is clear and easy to understand, but there are a few improvements that can be made to ensure that the model is focused on the correct diseases. Here are some suggestions for improving the prompt:",
+    "Provide a medical diagnosis for this patient from the specified disease categories. Use both the symptom description and any relevant knowledge graph information. Choose only from: Psoriasis, Varicose Veins, Typhoid, Chicken pox, Impetigo, Dengue, Fungal infection, Common Cold, Pneumonia, Dimorphic Hemorrhoids, Arthritis, Acne, Bronchial Asthma, Hypertension, Migraine, Cervical spondylosis, Jaundice, Malaria, urinary tract infection, allergy, gastroesophageal reflux disease, drug reaction, peptic ulcer disease, diabetes."
+  ],
+  "accuracy": 100.0,
+  "test_size": 10,
+  "disease_labels_used": [
+    "Psoriasis",
+    "Varicose Veins",
+    "Typhoid",
+    "Chicken pox",
+    "Impetigo",
+    "Dengue",
+    "Fungal infection",
+    "Common Cold",
+    "Pneumonia",
+    "Dimorphic Hemorrhoids",
+    "Arthritis",
+    "Acne",
+    "Bronchial Asthma",
+    "Hypertension",
+    "Migraine",
+    "Cervical spondylosis",
+    "Jaundice",
+    "Malaria",
+    "urinary tract infection",
+    "allergy",
+    "gastroesophageal reflux disease",
+    "drug reaction",
+    "peptic ulcer disease",
+    "diabetes"
+  ]
+}

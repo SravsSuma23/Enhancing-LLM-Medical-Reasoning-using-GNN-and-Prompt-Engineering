@@ -1,0 +1,7097 @@
+{
+  "93": {
+    "symptom_text": "The blood vessels on my legs are quite visible and give me a lot of pain. They're large and protrude from my skin. It is unusual and I am worried about it.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0038045",
+      "C0205398",
+      "C0205379",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "visible",
+      "pain"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0425659",
+      "C0322988",
+      "C0496955",
+      "C0005847",
+      "C1283786",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "legs",
+      "skin"
+    ]
+  },
+  "634": {
+    "symptom_text": "I've been having a tough time with this constant cough, difficulty breathing, and fatigue. My fever is high, and I've been coughing up a lot of thick, mucoid sputum. It's all been rather draining and exhausting, and I'm feeling quite sick at the moment.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C3165508",
+      "C0015672",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever",
+      "fatigue"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "749": {
+    "symptom_text": "I have been struggling with acid reflux, indigestion, and headaches, as well as blurred and distorted vision, excessive hunger, a sore neck, depression, irritability, and visual disturbance. These symptoms have been causing me a lot of problems and making it difficult to concentrate and function normally.",
+    "disease_label": "Migraine",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0149931"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "Migraine"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck"
+    ]
+  },
+  "20": {
+    "symptom_text": "The rashes on my skin are not healing. Moreover, I have noticed a sudden peeling of the skin, especially the skin on my elbows and knees. I am really worried about this.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C1527305",
+      "C0441602"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "rashes",
+      "peeling"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "136": {
+    "symptom_text": "I am having a terrible pain in my abdominal part, and I've been feeling really nauseated. I'm also experiencing a mild fever. I am really worried.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0027497",
+      "C0037747",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "fever",
+      "pain",
+      "nauseated"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C5200941"
+    ],
+    "body_part_terms": [
+      "abdominal"
+    ]
+  },
+  "504": {
+    "symptom_text": "My muscles have been really weak, and my neck has been extremely stiff. My joints have swollen, making it difficult to move about. Walking has been excruciatingly uncomfortable.",
+    "disease_label": "Arthritis",
+    "symptom_cuis": [
+      "C0577599",
+      "C0004895",
+      "C0032385",
+      "C0331285"
+    ],
+    "disease_cuis": [
+      "C0003864"
+    ],
+    "symptom_terms": [
+      "weak",
+      "swollen"
+    ],
+    "disease_terms": [
+      "Arthritis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0392905",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck",
+      "joints"
+    ]
+  },
+  "1008": {
+    "symptom_text": "I have a feeling of food or acid backing up into my throat. I chest pain which gets worse if I lie down. I get frequent heartburn or indigestion, after eating food and vomit it out",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0038045",
+      "C0042965",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "pain",
+      "vomit"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0206138",
+      "C0230069",
+      "C0235234",
+      "C0332243",
+      "C1280698",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "throat",
+      "chest"
+    ]
+  },
+  "947": {
+    "symptom_text": "My pee frequently has an odd smell and is either red or black, or both. The frequent changes in my body temperature usually keep me awake at night.",
+    "disease_label": "urinary tract infection",
+    "symptom_cuis": [
+      "C1328252",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0042029"
+    ],
+    "symptom_terms": [
+      "red"
+    ],
+    "disease_terms": [
+      "urinary tract infection"
+    ],
+    "body_part_cuis": [
+      "C0342276",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "body"
+    ]
+  },
+  "895": {
+    "symptom_text": "I've been experiencing intense itching, chills, vomiting, and a high fever. I'm also sweating a lot and have a headache. Nausea and muscle pain have been making me feel miserable.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0018681",
+      "C0423584",
+      "C0085593",
+      "C0423624",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C0375548",
+      "C0037747",
+      "C0042963",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "itching",
+      "chills",
+      "vomiting",
+      "headache",
+      "nausea",
+      "pain"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "87": {
+    "symptom_text": "My legs have been causing a lot of discomforts when I exercise. They feel heavy and swollen, and the veins are prominent and painful. I feel fatigued all the time.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0948296",
+      "C3165508",
+      "C0030193",
+      "C2364135",
+      "C0032385",
+      "C0234215",
+      "C0015672",
+      "C0577599"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "discomforts",
+      "swollen",
+      "painful",
+      "fatigued"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0322988",
+      "C0039128"
+    ],
+    "body_part_terms": [
+      "legs"
+    ]
+  },
+  "6": {
+    "symptom_text": "The skin around my mouth, nose, and eyes is red and inflamed. It is often itchy and uncomfortable. There is a noticeable inflammation in my nails.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C1535950",
+      "C0328099",
+      "C0033774",
+      "C1328252",
+      "C0442728",
+      "C2657734",
+      "C0021368",
+      "C0333348",
+      "C0849970",
+      "C0155169"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "red",
+      "inflamed",
+      "noticeable",
+      "inflammation"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C1123023",
+      "C0028432",
+      "C0496955",
+      "C0230028",
+      "C1278896",
+      "C3853310",
+      "C0178298",
+      "C1278910",
+      "C0037378",
+      "C4520765",
+      "C1546781",
+      "C0087178",
+      "C0028429",
+      "C0444099",
+      "C0021547",
+      "C0869679",
+      "C1278993",
+      "C1267547",
+      "C0751485",
+      "C1050055"
+    ],
+    "body_part_terms": [
+      "skin",
+      "mouth",
+      "nose",
+      "eyes",
+      "nails"
+    ]
+  },
+  "636": {
+    "symptom_text": "I've been dealing with a bad cough, breathing issues, and drowsiness. I've been coughing up a lot of thick, mucoid sputum and have a high fever. All of this has been really exhausting and exhausting, and right now I'm feeling rather ill.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "1134": {
+    "symptom_text": "Both my appetite and ongoing hunger are fierce. There are times when my stomach hurts and cramps. Following a meal, I have very painful gas and bloating.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0030193",
+      "C1291077",
+      "C0407295",
+      "C0457243",
+      "C0270814"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "cramps",
+      "painful",
+      "bloating"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "686": {
+    "symptom_text": "For a few days now, I've been suffering from a headache and chest pain, but today the dizziness and lack of balance got considerably worse.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "257": {
+    "symptom_text": "I have been feeling nauseous and have a constant urge to vomit. There is a strong pain behind my eyes and there are small red spots all over my arms.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0038045",
+      "C0027497",
+      "C0035222",
+      "C0457243",
+      "C0037747",
+      "C0042965"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "nauseous",
+      "vomit",
+      "pain",
+      "arms"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C0751485",
+      "C0457243",
+      "C0035222"
+    ],
+    "body_part_terms": [
+      "eyes",
+      "arms"
+    ]
+  },
+  "788": {
+    "symptom_text": "I have been experiencing severe back pain, a cough that produces phlegm, and weakness in my muscles. My neck also hurts and I have been feeling dizzy and unsteady on my feet.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0205082",
+      "C0038045",
+      "C0445319",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "severe",
+      "pain"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C1968515",
+      "C3874006",
+      "C0347981",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "neck",
+      "feet"
+    ]
+  },
+  "934": {
+    "symptom_text": "My lower abdomen hurts, and when I urinate, it feels like it's exploding. I've been having low body temps ever since I started having these new symptoms. Because of this, I've been weak.",
+    "disease_label": "urinary tract infection",
+    "symptom_cuis": [
+      "C0004895",
+      "C0331285"
+    ],
+    "disease_cuis": [
+      "C0042029"
+    ],
+    "symptom_terms": [
+      "weak"
+    ],
+    "disease_terms": [
+      "urinary tract infection"
+    ],
+    "body_part_cuis": [
+      "C1508499",
+      "C0267774",
+      "C0342276",
+      "C0000726",
+      "C0326164",
+      "C1281594"
+    ],
+    "body_part_terms": [
+      "abdomen",
+      "body"
+    ]
+  },
+  "9": {
+    "symptom_text": "The skin on my genitals is red and inflamed. It is often itchy, burning, and uncomfortable. There are rashes on different parts of the body too.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C1879338",
+      "C0181637",
+      "C0085635",
+      "C0086644",
+      "C0018210",
+      "C0328099",
+      "C0033774",
+      "C1328252",
+      "C0175627",
+      "C2657734",
+      "C0333348",
+      "C0849970",
+      "C0155169"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "red",
+      "inflamed",
+      "burning",
+      "rashes"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C0019342",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0559522",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "genitals",
+      "body"
+    ]
+  },
+  "382": {
+    "symptom_text": "I'm coughing nonstop and I'm shivering terribly. I have a stuffy nose and my face is under strain. In addition, my throat is coughing up some nasty gunk, and my chest hurts. My muscles hurt a lot, and I can't smell anything.",
+    "disease_label": "Common Cold",
+    "symptom_cuis": [
+      "C0439227",
+      "C0036973",
+      "C0436550"
+    ],
+    "disease_cuis": [
+      "C0009443"
+    ],
+    "symptom_terms": [
+      "hurt",
+      "shivering"
+    ],
+    "disease_terms": [
+      "Common Cold"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0817096",
+      "C0028432",
+      "C1278896",
+      "C0702166",
+      "C0206138",
+      "C0230069",
+      "C0349381",
+      "C0235234",
+      "C1280698",
+      "C0332243",
+      "C0001144",
+      "C0869679",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "nose",
+      "face",
+      "throat",
+      "chest"
+    ]
+  },
+  "1012": {
+    "symptom_text": "My burping and belching are frequent. I frequently get chest discomfort that spreads to the back of my neck, jaw, and arm. I have pressure and tension in my chest.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0948296",
+      "C0234215",
+      "C2364135"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "discomfort"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0206138",
+      "C1968515",
+      "C0332243",
+      "C3874006",
+      "C0027530",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest",
+      "back",
+      "neck"
+    ]
+  },
+  "1148": {
+    "symptom_text": "My mouth is filled with a sour, acidic flavour. I have frequent belching and burping. My upper abdomen has felt pressed in or full for the past few hours.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C1508499",
+      "C0267774",
+      "C0230028",
+      "C0087178",
+      "C1278910",
+      "C1267547",
+      "C0000726",
+      "C1281594"
+    ],
+    "body_part_terms": [
+      "mouth",
+      "abdomen"
+    ]
+  },
+  "316": {
+    "symptom_text": "I have been experiencing some really intense itching all over my body, along with redness and bumps on my skin. There are also these weird patches that are different colors than the rest of my skin, and sometimes I get these nodules that look like small bumps.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0041834",
+      "C0332575",
+      "C0231530",
+      "C0033774",
+      "C0015672"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "itching",
+      "redness"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "body",
+      "skin"
+    ]
+  },
+  "684": {
+    "symptom_text": "I had a headache and chest pain this morning, and as the day wore on, I also started to feel unsteady and unstable on my feet.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0347981",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest",
+      "feet"
+    ]
+  },
+  "583": {
+    "symptom_text": "I've recently developed a terrible rash on my skin. It's riddled with blackheads and pus-filled pimples. My skin has also been scurrying about.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "rash"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "792": {
+    "symptom_text": "I have been dealing with back pain, a persistent cough, and weakness in my limbs. My neck is sore and I have had issues with dizziness and loss of balance.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C1968515",
+      "C3874006",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "neck"
+    ]
+  },
+  "797": {
+    "symptom_text": "I've had back pain, a persistent cough, and weakness in my arms and legs. My neck hurts, and I've been feeling off-balance and woozy.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0457243",
+      "C0035222",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain",
+      "arms"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1281592",
+      "C1968515",
+      "C0457243",
+      "C0035222",
+      "C3874006",
+      "C0322988",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "arms",
+      "legs",
+      "neck"
+    ]
+  },
+  "1064": {
+    "symptom_text": "My skin occasionally peels off the rashes that I have. This makes me more vulnerable to infections. My hands begin to shake, and occasionally I have tremors.",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C0275524",
+      "C0009450",
+      "C3714514"
+    ],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [
+      "rashes",
+      "infections"
+    ],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "245": {
+    "symptom_text": "I'm running a high temperature. I've developed a rash on my face, neck, and arms. The rash consists of painful red lesions. My health is a concern for me.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0030193",
+      "C3687316",
+      "C0017095",
+      "C0743711",
+      "C0205700",
+      "C0457243",
+      "C0035222"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "red lesions",
+      "rash",
+      "arms",
+      "painful"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0702166",
+      "C0457243",
+      "C0349381",
+      "C0035222",
+      "C0001144",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "face",
+      "neck",
+      "arms"
+    ]
+  },
+  "691": {
+    "symptom_text": "I have been feeling fine all day, but suddenly developed a headache, chest pain, and dizziness while driving home from work. It's been hard for me to focus and concentrate on the road since then.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "110": {
+    "symptom_text": "I've been having a lot of trouble sleeping because of the high fever, headache and chills. I wake up every day having a terrible pain in my belly area.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0018681",
+      "C0085593",
+      "C0423624",
+      "C0037747",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "fever",
+      "headache",
+      "chills",
+      "pain"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0453543"
+    ],
+    "body_part_terms": [
+      "belly"
+    ]
+  },
+  "275": {
+    "symptom_text": "I've been feeling sick and feel a strong need to vomit. There is a sharp ache behind my eyes, and swollen red dots all over my back.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C2348127",
+      "C4319662",
+      "C0032385",
+      "C1273637",
+      "C1328252",
+      "C2657734",
+      "C0577599",
+      "C0849970",
+      "C0042965",
+      "C1319685",
+      "C4319719"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "vomit",
+      "ache",
+      "swollen",
+      "red"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C1968515",
+      "C0445447",
+      "C0751485",
+      "C3874006"
+    ],
+    "body_part_terms": [
+      "eyes",
+      "back"
+    ]
+  },
+  "924": {
+    "symptom_text": "Since a few days ago, I've been experiencing low temperatures and bloody urination. My head is in excruciating pain, and my urine smells awful. I can hardly control when I urinate, and the impulses come on suddenly.",
+    "disease_label": "urinary tract infection",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0042029"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "urinary tract infection"
+    ],
+    "body_part_cuis": [
+      "C0325339",
+      "C4319672",
+      "C1384611"
+    ],
+    "body_part_terms": [
+      "head"
+    ]
+  },
+  "928": {
+    "symptom_text": "I have to use the restroom frequently, yet only a few drops of pee are usually produced. My stomach aches a lot, and I can't seem to control the desire to urinate.",
+    "disease_label": "urinary tract infection",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0042029"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "urinary tract infection"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "296": {
+    "symptom_text": "The body pain I have been feeling is extreme. I has lost my appetite and developed rashes on my arms and face. The back of my eyes pain a lot.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0038045",
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C0457243",
+      "C0035222",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "pain",
+      "rashes",
+      "arms"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C1968515",
+      "C0702166",
+      "C0457243",
+      "C0035222",
+      "C0349381",
+      "C0342276",
+      "C3874006",
+      "C0751485",
+      "C0001144",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "body",
+      "arms",
+      "face",
+      "back",
+      "eyes"
+    ]
+  },
+  "865": {
+    "symptom_text": "I have a high fever, chills, and severe itching. In addition, I have a headache and have been perspiring a lot. I've also been bothered by nausea and muscular ache.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C2348127",
+      "C0018681",
+      "C0423584",
+      "C4319662",
+      "C0085593",
+      "C0205082",
+      "C0423624",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C1273637",
+      "C4319719",
+      "C0445319",
+      "C1319685",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "chills",
+      "severe",
+      "itching",
+      "headache",
+      "nausea",
+      "ache"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "617": {
+    "symptom_text": "I've been having breathing issues, a persistent cough, and exhaustion. I've been coughing up a lot of thick, mucoid sputum and have a very high fever. I'm just feeling so drained and tired from having to deal with all of this.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C0849970",
+      "C0035345",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever",
+      "tired"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "523": {
+    "symptom_text": "My neck has been extremely stiff and my muscles have been extremely weak. As a result of swelling in my joints, I find it difficult to move around without feeling stiff. Additionally, walking has been extremely uneasy.",
+    "disease_label": "Arthritis",
+    "symptom_cuis": [
+      "C0004895",
+      "C0038999",
+      "C0331285",
+      "C0442519"
+    ],
+    "disease_cuis": [
+      "C0003864"
+    ],
+    "symptom_terms": [
+      "weak",
+      "swelling"
+    ],
+    "disease_terms": [
+      "Arthritis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0392905",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck",
+      "joints"
+    ]
+  },
+  "1026": {
+    "symptom_text": "I'm not in the mood to eat, and swallowing is difficult. I often have this lingering feeling of fullness even after little meals. My typical symptoms include heartburn, nausea, and throat tingling.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0027497",
+      "C0423584"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "nausea"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C1280698",
+      "C0235234",
+      "C0031354",
+      "C0230069"
+    ],
+    "body_part_terms": [
+      "throat"
+    ]
+  },
+  "67": {
+    "symptom_text": "My legs are causing a lot of discomforts when I exercise. I get frequent cramps and the blood vessels have become quite noticeable.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0948296",
+      "C2364135",
+      "C0457243",
+      "C0234215",
+      "C0442728",
+      "C0270814"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "discomforts",
+      "cramps",
+      "noticeable"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C0425659",
+      "C0322988",
+      "C0005847",
+      "C1283786"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "legs"
+    ]
+  },
+  "577": {
+    "symptom_text": "This morning when I woke up, I discovered that I have an extremely bad rash all over my body. There are several pus-filled pimples and blackheads all around. My skin has also been moving around a lot.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "rash"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "body",
+      "skin"
+    ]
+  },
+  "603": {
+    "symptom_text": "I've been having issues with exhaustion, a dry cough, and breathing. I have a very high fever and have been coughing up a lot of thick, mucoid phlegm.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "1153": {
+    "symptom_text": "I have slow healing of wounds and cuts. I have this tingling sensation in my hand and numbness in both my hands and feet",
+    "disease_label": "diabetes",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0011860",
+      "C0011849"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "diabetes",
+      "diabetes"
+    ],
+    "body_part_cuis": [
+      "C0347981"
+    ],
+    "body_part_terms": [
+      "feet"
+    ]
+  },
+  "307": {
+    "symptom_text": "All over my body has been itching like crazy, and now there are red areas all over. Additionally, some of the patches have a different tone than my natural skin. And on my skin, there are these lumps or pimples that have developed.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C1328252",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "itching",
+      "red"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "body",
+      "skin"
+    ]
+  },
+  "986": {
+    "symptom_text": "I've been losing my appetite and having trouble swallowing. My nose has been running, and I have a sore throat.",
+    "disease_label": "allergy",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C3539909",
+      "C0020517",
+      "C0002111"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "allergy",
+      "allergy",
+      "allergy"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0028432",
+      "C1278896",
+      "C0230069",
+      "C0235234",
+      "C1280698",
+      "C0869679",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "nose",
+      "throat"
+    ]
+  },
+  "174": {
+    "symptom_text": "I've been suffering from severe itching all over my body, and it's driving me insane. I also have a red and irritating rash.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0017095",
+      "C0205082",
+      "C2697368",
+      "C0205700",
+      "C0231530",
+      "C0033774",
+      "C1328252",
+      "C2657734",
+      "C0849970",
+      "C0441723",
+      "C0445319"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "irritating",
+      "rash",
+      "severe",
+      "itching",
+      "red"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C0342276",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "body"
+    ]
+  },
+  "582": {
+    "symptom_text": "When I awoke this morning, I realised that I had a severe rash all over my body. There are many pus-filled pimples and blackheads all over the place. My skin has also been scurring\u00a0a lot.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C0205082",
+      "C0205700",
+      "C0017095",
+      "C0445319"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "rash",
+      "severe"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "body",
+      "skin"
+    ]
+  },
+  "1032": {
+    "symptom_text": "My tendency is to belch and burp frequently. I frequently get chest pain that spreads to my arm, jaw, and the back of my neck. There is pressure and stress in my chest.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0206138",
+      "C1968515",
+      "C0332243",
+      "C3874006",
+      "C0027530",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest",
+      "back",
+      "neck"
+    ]
+  },
+  "676": {
+    "symptom_text": "I have been feeling disoriented and dizzy, and have also had trouble keeping my balance. My headache has been a constant presence as well.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0018681"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "1129": {
+    "symptom_text": "I unknowingly lose weight and find it difficult to gain weight. To relieve the pain and discomfort I feel, I take antacids. My mouth hurts so much.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0948296",
+      "C0038045",
+      "C2364135",
+      "C0234215",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "pain",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0087178",
+      "C1278910",
+      "C1267547",
+      "C0230028"
+    ],
+    "body_part_terms": [
+      "mouth"
+    ]
+  },
+  "369": {
+    "symptom_text": "My eyes are always red and itchy, and my nose feels all stuffy and congested. I just feel kind of sick and tired all the time, and I keep coughing up all this gunk. My throat feels sore and scratchy, and I've noticed that the bumps on my neck are bigger than usual",
+    "disease_label": "Common Cold",
+    "symptom_cuis": [
+      "C0328099",
+      "C0033774",
+      "C1328252",
+      "C0035345",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0009443"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "red",
+      "tired"
+    ],
+    "disease_terms": [
+      "Common Cold"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C0869679",
+      "C0031354",
+      "C0028432",
+      "C1278896",
+      "C1281592",
+      "C0230069",
+      "C0235234",
+      "C1280698",
+      "C0751485",
+      "C0028429",
+      "C0027530",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "eyes",
+      "nose",
+      "throat",
+      "neck"
+    ]
+  },
+  "874": {
+    "symptom_text": "I've had intense itching, chills, vomiting, and a high fever. I'm also sweating a lot and have a headache. Nausea and muscle pain have been making me feel miserable.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0018681",
+      "C0423584",
+      "C0085593",
+      "C0423624",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C0375548",
+      "C0037747",
+      "C0042963",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "itching",
+      "chills",
+      "vomiting",
+      "headache",
+      "nausea",
+      "pain"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "126": {
+    "symptom_text": "I am having a lot of trouble sleeping because of the high fever and the headache. Moreover, I have constant belly pain, because of which I can't go to work.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0872996",
+      "C0423624",
+      "C0018681",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "fever",
+      "headache"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0453543"
+    ],
+    "body_part_terms": [
+      "belly"
+    ]
+  },
+  "265": {
+    "symptom_text": "The high fever I have been experiencing is accompanied by sweating and weakness. My muscles pain as a result I cannot work all day. ",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0872996",
+      "C0037747",
+      "C0038045",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "fever",
+      "pain"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "36": {
+    "symptom_text": "My skin rash has extended to other areas of my body, including my chest and belly. It is irritating and unpleasant, and it is frequently worst at night. I'm also experiencing skin flaking.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C0017095",
+      "C2697368",
+      "C0205700",
+      "C0015230",
+      "C0011974",
+      "C0441723"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "irritating",
+      "skin rash",
+      "rash"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C0206138",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0332243",
+      "C0453543",
+      "C0496955",
+      "C0326164",
+      "C0444099",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "skin",
+      "body",
+      "chest",
+      "belly"
+    ]
+  },
+  "62": {
+    "symptom_text": "The veins in my legs are causing discomfort and difficulty sleeping at night. I have no idea why it is happening. I get cramps when I sprint.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0948296",
+      "C2364135",
+      "C0457243",
+      "C0234215",
+      "C0270814"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "discomfort",
+      "cramps"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0322988",
+      "C0039128"
+    ],
+    "body_part_terms": [
+      "legs"
+    ]
+  },
+  "982": {
+    "symptom_text": "I have breathing problems and become out of breath easily. My eyes ache, I have a dry, hacking cough, and my face and body are bloated.",
+    "disease_label": "allergy",
+    "symptom_cuis": [
+      "C2348127",
+      "C4319662",
+      "C1273637",
+      "C1319685",
+      "C4319719"
+    ],
+    "disease_cuis": [
+      "C3539909",
+      "C0020517",
+      "C0002111"
+    ],
+    "symptom_terms": [
+      "ache"
+    ],
+    "disease_terms": [
+      "allergy",
+      "allergy",
+      "allergy"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C0702166",
+      "C0349381",
+      "C0342276",
+      "C0001144",
+      "C0751485",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "eyes",
+      "face",
+      "body"
+    ]
+  },
+  "269": {
+    "symptom_text": "The muscle pain I have been experiencing is severe and feels like a constant ache. There are red spots all over my body and the itching is causing me a lot of discomfort.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0948296",
+      "C0038045",
+      "C2348127",
+      "C4319662",
+      "C2364135",
+      "C0205082",
+      "C1273637",
+      "C0231530",
+      "C0033774",
+      "C0234215",
+      "C0037747",
+      "C0445319",
+      "C1319685",
+      "C4319719"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "pain",
+      "severe",
+      "ache",
+      "itching",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C0342276",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "body"
+    ]
+  },
+  "1164": {
+    "symptom_text": "I struggle to focus and have emotional swings. At times, my head seems cloudy and foggy, making it challenging for me to do even simple tasks.",
+    "disease_label": "diabetes",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0011860",
+      "C0011849"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "diabetes",
+      "diabetes"
+    ],
+    "body_part_cuis": [
+      "C0325339",
+      "C4319672",
+      "C1384611"
+    ],
+    "body_part_terms": [
+      "head"
+    ]
+  },
+  "795": {
+    "symptom_text": "I have been suffering from back pain, a chronic cough, and weakness in my arms and legs. My neck hurts and I have been feeling dizzy and off balance",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0457243",
+      "C0035222",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain",
+      "arms"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1281592",
+      "C1968515",
+      "C0457243",
+      "C0035222",
+      "C3874006",
+      "C0322988",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "arms",
+      "legs",
+      "neck"
+    ]
+  },
+  "318": {
+    "symptom_text": "I've been experiencing a lot of itching, which has been accompanied with a rash that appears to be growing worse over time. There are also certain areas of skin that are different colours from the rest, and I've spotted several lumps that resemble little nodes.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "rash",
+      "itching"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "122": {
+    "symptom_text": "There is a distinct pain in my abdominal part. I am not sure what it is. I am also going through constant vomiting and feel nauseous.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0038045",
+      "C0027497",
+      "C0375548",
+      "C0037747",
+      "C0042963"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "pain",
+      "vomiting",
+      "nauseous"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C5200941"
+    ],
+    "body_part_terms": [
+      "abdominal"
+    ]
+  },
+  "520": {
+    "symptom_text": "I've been feeling really weak in my muscles and my neck has been really stiff. My joints have been swelling up and it's hard for me to move around without feeling stiff. Walking has been really painful too.",
+    "disease_label": "Arthritis",
+    "symptom_cuis": [
+      "C0030193",
+      "C0442519",
+      "C0038999",
+      "C0331285",
+      "C0004895"
+    ],
+    "disease_cuis": [
+      "C0003864"
+    ],
+    "symptom_terms": [
+      "weak",
+      "swelling",
+      "painful"
+    ],
+    "disease_terms": [
+      "Arthritis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0392905",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck",
+      "joints"
+    ]
+  },
+  "34": {
+    "symptom_text": "My nails are starting to have small pits on them. I am worried and don't know what is causing it. Also, my joints pain and there are rashes on my arms and back.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C0457243",
+      "C0035222",
+      "C0003862",
+      "C0019559"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "joints pain",
+      "rashes",
+      "arms"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C0392905",
+      "C1968515",
+      "C0457243",
+      "C0035222",
+      "C3853310",
+      "C3874006",
+      "C0037378",
+      "C1050055"
+    ],
+    "body_part_terms": [
+      "nails",
+      "joints",
+      "arms",
+      "back"
+    ]
+  },
+  "134": {
+    "symptom_text": "I've had a persistent stomach pain for the past week, and it is not healing even with medication. I feel like vomiting and can't eat anything, and because of which I have become extremely weak.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0038045",
+      "C0331285",
+      "C0375548",
+      "C0037747",
+      "C0042963",
+      "C0004895"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "pain",
+      "vomiting",
+      "weak"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "798": {
+    "symptom_text": "I have been struggling with back pain, a productive cough, and weakness in my muscles. My neck is sore and I have had problems with dizziness and unsteady balance.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C1968515",
+      "C3874006",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "neck"
+    ]
+  },
+  "693": {
+    "symptom_text": "I was out shopping when I started feeling a headache, chest pain, and dizziness. It's been hard for me to focus and concentrate on my tasks since then.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "73": {
+    "symptom_text": "As I am overweight, I have noticed that my legs are swollen and the blood vessels are more visible than usual. The swelling seems to be getting worse over time.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0205379",
+      "C0442519",
+      "C0038999",
+      "C0032385",
+      "C0497406",
+      "C0205398",
+      "C0555701",
+      "C0577599"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "overweight",
+      "swollen",
+      "visible",
+      "swelling"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C0425659",
+      "C0322988",
+      "C0005847",
+      "C1283786"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "legs"
+    ]
+  },
+  "674": {
+    "symptom_text": "I have been struggling with a headache that feels like a tight band around my head, along with chest pain and dizziness.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0325339",
+      "C1384611",
+      "C0206138",
+      "C0332243",
+      "C4319672",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "head",
+      "chest"
+    ]
+  },
+  "602": {
+    "symptom_text": "I have a persistent cough and have been feeling quite fatigued. My fever is through the roof, and I'm having trouble breathing. When I cough, I also cough up a lot of mucous.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C3165508",
+      "C0015672",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever",
+      "fatigued"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "856": {
+    "symptom_text": "I've had intense itching all over my body, accompanied by chills and vomiting. My fever is really high and I've been sweating excessively. I also have a headache and feel nauseous. My muscles are really painful.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0030193",
+      "C0018681",
+      "C0085593",
+      "C0423624",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C0375548",
+      "C0042963",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "itching",
+      "chills",
+      "vomiting",
+      "headache",
+      "nauseous",
+      "painful"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [
+      "C0342276",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "body"
+    ]
+  },
+  "157": {
+    "symptom_text": "The itching is making it hard for me to sleep at night. I can't get any rest. I have also lost my appetite and feel lethargic.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C0023380"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "itching",
+      "lethargic"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "109": {
+    "symptom_text": "Diarrhea has been really watery and foul-smelling, and it's been accompanied by abdominal pain. I feel like vomiting most of the time.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0000737",
+      "C0375548",
+      "C0423651",
+      "C0042963",
+      "C0011991"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "abdominal pain",
+      "diarrhea",
+      "vomiting"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C5200941"
+    ],
+    "body_part_terms": [
+      "abdominal"
+    ]
+  },
+  "614": {
+    "symptom_text": "I've been struggling with fatigue and a constant cough that's been making it difficult to breathe. My fever is high, and I've been coughing up a lot of thick, mucoid sputum.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C3165508",
+      "C0015672",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever",
+      "fatigue"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "830": {
+    "symptom_text": "I have been feeling itchy and have been vomiting. I am also very tired and have lost weight. My fever is high and my skin has become yellow. I have been experiencing abdominal pain as well.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0000737",
+      "C0872996",
+      "C0328099",
+      "C0033774",
+      "C0035345",
+      "C0375548",
+      "C0423651",
+      "C0042963",
+      "C0849970",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "abdominal pain",
+      "itchy",
+      "fever",
+      "vomiting",
+      "tired"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C5200941",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "abdominal"
+    ]
+  },
+  "1138": {
+    "symptom_text": "My mouth is filled with an acidic, sour flavour. Burping and belching are frequent in me. For a few hours, my upper abdomen has felt pressured or full.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C1508499",
+      "C0267774",
+      "C0230028",
+      "C0087178",
+      "C1278910",
+      "C1267547",
+      "C0000726",
+      "C1281594"
+    ],
+    "body_part_terms": [
+      "mouth",
+      "abdomen"
+    ]
+  },
+  "1114": {
+    "symptom_text": "My hunger and appetite are persistent and ravenous. Periodically, my stomach may cramp and spasm. After eating, I have bloating and gas, which makes me quite uncomfortable.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C1291077",
+      "C0407295",
+      "C0270814",
+      "C0217846"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "cramp",
+      "bloating"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "1035": {
+    "symptom_text": "I routinely experience heartburn and indigestion, particularly after consuming spicy or fatty foods. When I lean forward or lie down, my chest discomfort becomes worse. My chest hurts a lot as well.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0948296",
+      "C0234215",
+      "C2364135"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "discomfort"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "679": {
+    "symptom_text": "I have been experiencing a headache that feels like a sharp pain in my temples, along with chest pain and dizziness.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "952": {
+    "symptom_text": "I hace difficulty in breething and shortness of breath. I cough uncontrollably and get itchy eyes and swelling on my face and other body parts",
+    "disease_label": "allergy",
+    "symptom_cuis": [
+      "C0033774",
+      "C0038999",
+      "C0328099",
+      "C0442519"
+    ],
+    "disease_cuis": [
+      "C3539909",
+      "C0020517",
+      "C0002111"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "swelling"
+    ],
+    "disease_terms": [
+      "allergy",
+      "allergy",
+      "allergy"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C0702166",
+      "C0349381",
+      "C0342276",
+      "C0001144",
+      "C0751485",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "eyes",
+      "face",
+      "body"
+    ]
+  },
+  "616": {
+    "symptom_text": "I've been experiencing a high fever, a persistent cough, and shortness of breath. I've also been producing a lot of thick, mucoid sputum, and I'm feeling very tired and weak.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C0035345",
+      "C0331285",
+      "C0849970",
+      "C0004895",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever",
+      "tired",
+      "weak"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "97": {
+    "symptom_text": "My legs' skin around the veins is unusual. There appears to be a large bruise. Nowadays, I get frequent cramps when I sprint or run.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0457243",
+      "C0270814",
+      "C0009938"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "bruise",
+      "cramps"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0322988",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "legs",
+      "skin"
+    ]
+  },
+  "240": {
+    "symptom_text": "My face is covered in sores. Most of them are near my nose and lips. The lesions are causing discomfort or suffering, and a yellow or rust-colored fluid is oozing from them.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0948296",
+      "C2364135",
+      "C0037284",
+      "C0234215",
+      "C0085492"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "lesions",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C0028432",
+      "C1278896",
+      "C0702166",
+      "C0175722",
+      "C0349381",
+      "C0001144",
+      "C0869679",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "face",
+      "nose",
+      "lips"
+    ]
+  },
+  "697": {
+    "symptom_text": "I was in the middle of a meeting when I suddenly developed a headache, chest pain, and dizziness. It's been hard for me to focus and concentrate on the discussion since then.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "63": {
+    "symptom_text": "The swelling in my legs is causing me to have difficulty fitting into my shoes. I can't sprint or stand for long periods of time. I can see some swollen blood vessels.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0442519",
+      "C0038999",
+      "C0425656",
+      "C0424829",
+      "C0425657"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "swollen blood vessels",
+      "swelling"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C0425659",
+      "C0322988",
+      "C0005847",
+      "C1283786"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "legs"
+    ]
+  },
+  "694": {
+    "symptom_text": "When I first experienced a headache, chest pain, and lightheadedness, I was out shopping. Since then, it has been difficult for me to concentrate on my work.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "1102": {
+    "symptom_text": "I have difficulty swallowing food and often get a sensation of the food getting stuck in my throat. I have constant belching and bloating. There is a persitent sour taste in my mouth",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C1291077",
+      "C0407295"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "bloating"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0230028",
+      "C0230069",
+      "C0087178",
+      "C0235234",
+      "C1278910",
+      "C1267547",
+      "C1280698"
+    ],
+    "body_part_terms": [
+      "throat",
+      "mouth"
+    ]
+  },
+  "1038": {
+    "symptom_text": "It feels like food or acid is backing up in my throat. My chest discomfort only becomes worse while I'm lying down. After eating, I frequently have heartburn or indigestion and throw up.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0948296",
+      "C0234215",
+      "C2364135"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "discomfort"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0206138",
+      "C0230069",
+      "C0235234",
+      "C0332243",
+      "C1280698",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "throat",
+      "chest"
+    ]
+  },
+  "660": {
+    "symptom_text": "I have been experiencing symptoms such as a headache, chest pain, dizziness, loss of balance, and difficulty focusing.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "1126": {
+    "symptom_text": "Bending down or reclining down only makes my stomach feel more. I have pain after eating some foods, such as hot or acidic food. I occasionally get loose stools as a result of this.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "682": {
+    "symptom_text": "While taking a walk, I suddenly started experiencing headache, chest pain, and dizziness after feeling fine all day. Since then, it has been challenging for me to concentrate and focus.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "890": {
+    "symptom_text": "I have a high fever, severe itching, chills, and vomiting. I also have a headache and have been perspiring a lot. My discomfort has also been brought on by nausea and muscle ache.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0948296",
+      "C2364135",
+      "C2348127",
+      "C0027497",
+      "C0375548",
+      "C0042963",
+      "C0034362",
+      "C0205082",
+      "C4319662",
+      "C0018681",
+      "C0423584",
+      "C0085593",
+      "C0231530",
+      "C0033774",
+      "C1273637",
+      "C0445319",
+      "C1319685",
+      "C0008058",
+      "C0423624",
+      "C0234215",
+      "C4319719"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "severe",
+      "itching",
+      "chills",
+      "vomiting",
+      "headache",
+      "discomfort",
+      "nausea",
+      "ache"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "1054": {
+    "symptom_text": "I feel very nauseous and have chest pain. Recently I have been experiencing chest pain. I feel very uneasy and often sweat profusely",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [
+      "C0038045",
+      "C0027497",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [
+      "nauseous",
+      "pain"
+    ],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "525": {
+    "symptom_text": "My neck has been extremely tight and my muscles have been feeling extremely weak. My joints have been swollen and I've been walking around with a lot of stiffness. Additionally, walking has been extremely uneasy.",
+    "disease_label": "Arthritis",
+    "symptom_cuis": [
+      "C0577599",
+      "C0004895",
+      "C0032385",
+      "C0331285"
+    ],
+    "disease_cuis": [
+      "C0003864"
+    ],
+    "symptom_terms": [
+      "weak",
+      "swollen"
+    ],
+    "disease_terms": [
+      "Arthritis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0392905",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck",
+      "joints"
+    ]
+  },
+  "150": {
+    "symptom_text": "I've been experiencing intense itching all over my skin, and it's driving me crazy. I also have a rash that's red and inflamed.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0017095",
+      "C0205700",
+      "C0231530",
+      "C0033774",
+      "C1328252",
+      "C2657734",
+      "C0333348",
+      "C0849970",
+      "C0155169"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "rash",
+      "itching",
+      "red",
+      "inflamed"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "198": {
+    "symptom_text": "I have seen rashes on my arms and neck and it itches if I scratch them. I've also had a high fever for a few days. I have no idea what is causing it. The itching is causing me a lot of discomforts.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0872996",
+      "C0948296",
+      "C0181637",
+      "C0085635",
+      "C2364135",
+      "C0439204",
+      "C0018210",
+      "C0457243",
+      "C0035222",
+      "C0231530",
+      "C0033774",
+      "C0234215",
+      "C0994894",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "fever",
+      "rashes",
+      "arms",
+      "itches",
+      "itching",
+      "discomforts"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0027530",
+      "C0457243",
+      "C0035222"
+    ],
+    "body_part_terms": [
+      "arms",
+      "neck"
+    ]
+  },
+  "181": {
+    "symptom_text": "I have a high fever and a mild headache. I'm tired most of the time and completely lost my appetite.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0872996",
+      "C0018681",
+      "C0423624",
+      "C0035345",
+      "C0849970",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "fever",
+      "headache",
+      "tired"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "302": {
+    "symptom_text": "I've had a rash on my skin that looks like dischromic patches, and I also have a lot of nodular eruptions and really bad itching. During the previous week, it has become worse.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "rash",
+      "itching"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "95": {
+    "symptom_text": "My legs' swelling has become worse over the last couple of days. I can see the blood vessels protruding out of the skin. This is quite unusual.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0021818",
+      "C0038999",
+      "C0442519"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "swelling",
+      "protruding"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0425659",
+      "C0322988",
+      "C0496955",
+      "C0005847",
+      "C1283786",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "legs",
+      "skin"
+    ]
+  },
+  "293": {
+    "symptom_text": "I have been experiencing a severe fever that is accompanied by pain behind my eyes and headache. I feel tired and exhasuted because of which I cannot do any work.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0018681",
+      "C0205082",
+      "C0423624",
+      "C0004095",
+      "C0037747",
+      "C0849970",
+      "C0445319",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "feel tired",
+      "fever",
+      "severe",
+      "pain",
+      "headache"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C0751485"
+    ],
+    "body_part_terms": [
+      "eyes"
+    ]
+  },
+  "661": {
+    "symptom_text": "I've been suffering from symptoms including a headache, chest pain, dizziness, losing my balance, and trouble concentrating.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "1086": {
+    "symptom_text": "Sometimes my skin starts to flake off from my rashes. I'm more prone to becoming sick as a result. On occasion, my hands begin to quiver and I begin to tremble.",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [
+      "C0018210",
+      "C0181637",
+      "C0085635"
+    ],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [
+      "rashes"
+    ],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "810": {
+    "symptom_text": "I've been feeling scratchy and throwing up. I have lost weight and am also really exhausted. My skin has become yellow, and I have a severe fever. I have stomach ache and black urine.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0872996",
+      "C0205082",
+      "C0221512",
+      "C0445319",
+      "C0238439",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "stomach ache",
+      "fever",
+      "severe"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "442": {
+    "symptom_text": "I've been suffering with chills, tiredness, and a cough recently. I've been sweating tremendously and feeling overall unwell and weak. I've also had some thick, black phlegm. My chest aches, and my heart has been racing.",
+    "disease_label": "Pneumonia",
+    "symptom_cuis": [
+      "C0085593",
+      "C0004895",
+      "C0331285",
+      "C0008058"
+    ],
+    "disease_cuis": [
+      "C0032285"
+    ],
+    "symptom_terms": [
+      "chills",
+      "weak"
+    ],
+    "disease_terms": [
+      "Pneumonia"
+    ],
+    "body_part_cuis": [
+      "C0087114",
+      "C0018837",
+      "C0206138",
+      "C0221500",
+      "C1123020",
+      "C0332243",
+      "C1510495",
+      "C0043137",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest",
+      "heart"
+    ]
+  },
+  "61": {
+    "symptom_text": "Recently, the pain in my calves has been constant and becomes worse when I stand or walk for long periods of time. My legs have started to swell and also some blood vessels are quite noticeable.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0442728",
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "pain",
+      "noticeable"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C0002170",
+      "C0425659",
+      "C0322988",
+      "C0005847",
+      "C1283786"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "calves",
+      "legs"
+    ]
+  },
+  "129": {
+    "symptom_text": "I've also been suffering from diarrhea, which has been really uncomfortable. It comes and goes, and it's accompanied by stomach aches and vomiting.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0042963",
+      "C0011991",
+      "C0375548"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "diarrhea",
+      "vomiting"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "739": {
+    "symptom_text": "I have been suffering from acid reflux, indigestion, and frequent headaches, as well as distorted vision, excessive hunger, a sore neck, depression, irritability, and visual disturbance.",
+    "disease_label": "Migraine",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0149931"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "Migraine"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck"
+    ]
+  },
+  "1094": {
+    "symptom_text": "My tongue also changes in taste and scent, leaving a metallic aftertaste. can have excruciating joint and muscle pain",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [
+      "C0038045",
+      "C0022417",
+      "C0444497",
+      "C0037747",
+      "C1269611"
+    ],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [
+      "joint",
+      "pain"
+    ],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [
+      "C0022417",
+      "C1278913",
+      "C0444497",
+      "C0426498",
+      "C0040408",
+      "C1269611"
+    ],
+    "body_part_terms": [
+      "tongue",
+      "joint"
+    ]
+  },
+  "1123": {
+    "symptom_text": "I've lost a lot of stuff because of my bloody stools, including iron and bloos. Because of this, I now have anaemia and usually feel fairly weak.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0004895",
+      "C0331285"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "weak"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "116": {
+    "symptom_text": "I am experiencing extreme belly pain and constipation. Every night, I have a severe fever along with chills and headaches. The last couple of days has been really uncomfortable.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0872996",
+      "C0221152",
+      "C0205082",
+      "C0085593",
+      "C0009806",
+      "C0445319",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "fever",
+      "constipation",
+      "severe",
+      "chills"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0453543"
+    ],
+    "body_part_terms": [
+      "belly"
+    ]
+  },
+  "1106": {
+    "symptom_text": "I have abdominal pain and it gets only worse if I bend over or lie down. I feel discomfort when I eat certain foods such as spicy or acidic food. Sometimes I get loose stools because of this",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0000737",
+      "C0948296",
+      "C2364135",
+      "C0234215",
+      "C0423651"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "abdominal pain",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C5200941"
+    ],
+    "body_part_terms": [
+      "abdominal"
+    ]
+  },
+  "839": {
+    "symptom_text": "I've been feeling extremely scratchy, sick, and worn out. In addition, I've lost weight and have a temperature. My urine is dark, and my skin has turned yellow. Additionally, I have been experiencing stomach pain.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "310": {
+    "symptom_text": "I have an itchy skin and lots of red bumps on my arms and legs. There are some weird looking spots on my skin too. And sometimes there are bumps that feel kind of hard.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0328099",
+      "C0457243",
+      "C0035222",
+      "C0033774",
+      "C1328252",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "red",
+      "arms"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0035222",
+      "C0178298",
+      "C0457243",
+      "C0322988",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "arms",
+      "legs"
+    ]
+  },
+  "851": {
+    "symptom_text": "I've had a high temperature, vomiting, chills, and intense itching. I also have a headache and am perspiring a lot. I'm queasy, and my muscles hurt a lot.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0018681",
+      "C0439227",
+      "C0085593",
+      "C0423624",
+      "C0231530",
+      "C0033774",
+      "C0375548",
+      "C0042963",
+      "C0008058"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "hurt",
+      "vomiting",
+      "chills",
+      "itching",
+      "headache"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "215": {
+    "symptom_text": "I initially had rashes on my face and near my nose. But now the rash is spreading down my arms and legs.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0017095",
+      "C0085635",
+      "C0181637",
+      "C0018210",
+      "C0205700",
+      "C0457243",
+      "C0035222",
+      "C0441800",
+      "C0332261"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "rash",
+      "rashes",
+      "spreading",
+      "arms"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C0028432",
+      "C1278896",
+      "C0702166",
+      "C0457243",
+      "C0349381",
+      "C0035222",
+      "C0322988",
+      "C0001144",
+      "C0869679",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "face",
+      "nose",
+      "arms",
+      "legs"
+    ]
+  },
+  "345": {
+    "symptom_text": "I've had a tendency of itching on my skin, that frequently turns into a rash. There are also some strange patches of skin that are a different tone than the rest of my\u00a0skin, and I regularly get little lumps that mimic nodules.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "rash",
+      "itching"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "997": {
+    "symptom_text": "My throat always tickles, and I'm worn out. Additionally, my skin has started to feel dry. Ocular inflammation occasionally affects me.",
+    "disease_label": "allergy",
+    "symptom_cuis": [
+      "C1535950",
+      "C0021368"
+    ],
+    "disease_cuis": [
+      "C3539909",
+      "C0020517",
+      "C0002111"
+    ],
+    "symptom_terms": [
+      "inflammation"
+    ],
+    "disease_terms": [
+      "allergy",
+      "allergy",
+      "allergy"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C0230069",
+      "C1278993",
+      "C0178298",
+      "C0235234",
+      "C0496955",
+      "C1280698",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "throat",
+      "skin"
+    ]
+  },
+  "171": {
+    "symptom_text": "I have no energy and have lost my appetite. I'm feeling really sick and don't know what's wrong. Also, there are small red spots starting to show on my skin.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0038817",
+      "C0439252"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "no energy"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "404": {
+    "symptom_text": "I've been having chills and feeling exhausted, and I can't seem to shake this cough. My chest hurts when I cough, and my heart feels like it's going a million miles an hour. The phlegm I'm coughing up is a dirty rust color.",
+    "disease_label": "Pneumonia",
+    "symptom_cuis": [
+      "C0085593",
+      "C0008058"
+    ],
+    "disease_cuis": [
+      "C0032285"
+    ],
+    "symptom_terms": [
+      "chills"
+    ],
+    "disease_terms": [
+      "Pneumonia"
+    ],
+    "body_part_cuis": [
+      "C0087114",
+      "C0018837",
+      "C0206138",
+      "C0221500",
+      "C1123020",
+      "C0332243",
+      "C1510495",
+      "C0043137",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest",
+      "heart"
+    ]
+  },
+  "147": {
+    "symptom_text": "I've lost a lot of weight in the last week because I couldn't eat much due to nausea and vomiting. This is followed by a high fever, headache, and stomach pain.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0018681",
+      "C0423584",
+      "C0027497",
+      "C0423624",
+      "C0375548",
+      "C0037747",
+      "C0042963",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "fever",
+      "nausea",
+      "vomiting",
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "879": {
+    "symptom_text": "I've been experiencing severe itching, chills, vomiting, and a high fever. I'm also sweating a lot and have a headache. Nausea and muscle pain have been causing me a lot of discomfort.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0948296",
+      "C2364135",
+      "C0027497",
+      "C0375548",
+      "C0042963",
+      "C0034362",
+      "C0205082",
+      "C0038045",
+      "C0018681",
+      "C0423584",
+      "C0085593",
+      "C0231530",
+      "C0033774",
+      "C0445319",
+      "C0008058",
+      "C0423624",
+      "C0234215",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "severe",
+      "itching",
+      "chills",
+      "vomiting",
+      "headache",
+      "nausea",
+      "pain",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "189": {
+    "symptom_text": "I'm feeling really nauseous and uneasy. I'm not sure what it might be. I've seen rashes on my arms and legs. I have lost my appetite and feel exhausted every day.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C0027497",
+      "C0035222",
+      "C0457243"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "nauseous",
+      "rashes",
+      "arms"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C0322988",
+      "C0039128",
+      "C0457243",
+      "C0035222"
+    ],
+    "body_part_terms": [
+      "arms",
+      "legs"
+    ]
+  },
+  "912": {
+    "symptom_text": "I have to constantly to go the bathroom to relieve myself, but cant seem to empty my bladder. I get these very strong and uncontrollable urges to pee and sometimes get dark or bloody pee",
+    "disease_label": "urinary tract infection",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0042029"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "urinary tract infection"
+    ],
+    "body_part_cuis": [
+      "C1281573",
+      "C0412629",
+      "C0005682"
+    ],
+    "body_part_terms": [
+      "bladder"
+    ]
+  },
+  "92": {
+    "symptom_text": "Walking is tough for me because of cramps in my calves. Obesity, I believe, is the cause of this. After a while of working, I'm exhausted.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0028754",
+      "C0270814",
+      "C0457243"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "cramps",
+      "obesity"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0002170"
+    ],
+    "body_part_terms": [
+      "calves"
+    ]
+  },
+  "426": {
+    "symptom_text": "I can't seem to catch my breath and I'm sweating a lot. I feel really sick and have a lot of phlegm in my throat. My chest hurts and my heart is racing. The mucus I'm coughing up is brownish and stringy.",
+    "disease_label": "Pneumonia",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0032285"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "Pneumonia"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0087114",
+      "C0018837",
+      "C0206138",
+      "C0230069",
+      "C0221500",
+      "C1123020",
+      "C0235234",
+      "C0332243",
+      "C1510495",
+      "C0043137",
+      "C1280698",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "throat",
+      "chest",
+      "heart"
+    ]
+  },
+  "845": {
+    "symptom_text": "I've been losing weight and experiencing nausea, itching, and exhaustion. My skin has become yellow, and I have a severe fever. I have dark urine, and I've been having stomach pain.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0423584",
+      "C0205082",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C0037747",
+      "C0445319",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "fever",
+      "nausea",
+      "itching",
+      "severe",
+      "pain"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "847": {
+    "symptom_text": "I've been losing weight and experiencing severe itching, nausea, and exhaustion. My skin has become yellow, and I have a severe fever. I have dark urine, and I've been having stomach pain.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0423584",
+      "C0205082",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C0037747",
+      "C0445319",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "fever",
+      "severe",
+      "itching",
+      "nausea",
+      "pain"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "643": {
+    "symptom_text": "In addition to sleepiness, I've been having trouble breathing due to a persistent cough. I've been coughing up a lot of thick, mucoid sputum and have a high fever.",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "1077": {
+    "symptom_text": "My body itches all over, and I have rashes on my back and chest. My skin can be flaky on sometimes, which commonly results in body marks.",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [
+      "C0181637",
+      "C0085635",
+      "C0439204",
+      "C0018210",
+      "C0994894"
+    ],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [
+      "itches",
+      "rashes"
+    ],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C1968515",
+      "C0206138",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C3874006",
+      "C0332243",
+      "C0496955",
+      "C0326164",
+      "C0444099",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "body",
+      "back",
+      "chest",
+      "skin"
+    ]
+  },
+  "1191": {
+    "symptom_text": "My vision is blurry, and it feels like it's getting worse. All the time, I feel worn out and fatigued. I occasionally have extreme lightheadedness and vertigo as well.",
+    "disease_label": "diabetes",
+    "symptom_cuis": [
+      "C3165508",
+      "C0015672"
+    ],
+    "disease_cuis": [
+      "C0011860",
+      "C0011849"
+    ],
+    "symptom_terms": [
+      "fatigued"
+    ],
+    "disease_terms": [
+      "diabetes",
+      "diabetes"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "654": {
+    "symptom_text": "I've been experiencing balance issues, a headache, chest pain, and dizziness. My ability to concentrate and focus has also been challenging.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "138": {
+    "symptom_text": "Most of the time I feel fatigued. I don't want to eat anything. I get a high fever and chills every night. Moreover, I have been vomiting since yesterday.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0872996",
+      "C0085593",
+      "C0015672",
+      "C0375548",
+      "C3165508",
+      "C0042963",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "fever",
+      "fatigued",
+      "chills",
+      "vomiting"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "114": {
+    "symptom_text": "The abdominal pain has been coming and going, and it's been really unpleasant. It's been accompanied by constipation and vomiting. I feel really concerned about my health.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0000737",
+      "C0221152",
+      "C0009806",
+      "C0375548",
+      "C0423651",
+      "C0042963"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "abdominal pain",
+      "constipation",
+      "vomiting"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C5200941"
+    ],
+    "body_part_terms": [
+      "abdominal"
+    ]
+  },
+  "1120": {
+    "symptom_text": "I occasionally have burning in my upper abdomen throughout the day or at night. I get heartburn, indigestion, and regular episodes of severe nausea.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C1879338",
+      "C0423584",
+      "C0086644",
+      "C0205082",
+      "C0027497",
+      "C0175627",
+      "C0445319"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "burning",
+      "severe",
+      "nausea"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0267774",
+      "C0000726",
+      "C1508499",
+      "C1281594"
+    ],
+    "body_part_terms": [
+      "abdomen"
+    ]
+  },
+  "1096": {
+    "symptom_text": "When I have a temperature, I feel pretty nauseous and lightheaded. My heart is pounding, and my mind is absolutely foggy. Everything feels a little hazy to me, and I'm having difficulties thinking clearly.",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [
+      "C0027497"
+    ],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [
+      "nauseous"
+    ],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [
+      "C0087114",
+      "C0018837",
+      "C1123020",
+      "C0221500",
+      "C1510495",
+      "C0043137"
+    ],
+    "body_part_terms": [
+      "heart"
+    ]
+  },
+  "349": {
+    "symptom_text": "There are now red blotches all over my body where I have been itching horribly all over. A few of the patches also differ in complexion from\u00a0my natural skin. And these lumps or bumps have developed on my skin.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C1328252",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "red",
+      "itching"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "body",
+      "skin"
+    ]
+  },
+  "1043": {
+    "symptom_text": "I always get a sour taste in my mouth, even when I don't have anything acidic in my stomach. I regularly have the hiccups and a knot in my throat.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0031354",
+      "C0230028",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C0230069",
+      "C0087178",
+      "C3714551",
+      "C1278910",
+      "C1280698",
+      "C0235234",
+      "C1267547",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "mouth",
+      "stomach",
+      "throat"
+    ]
+  },
+  "632": {
+    "symptom_text": " must confess that I've been experiencing shortness of breath, a persistent cough, and a high fever. I've also been producing a lot of thick, mucoid sputum, and I'm feeling quite drained and exhausted. It's all been rather tough to deal with, and I'm feeling quite sick at the moment",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "111": {
+    "symptom_text": "I've also been experiencing some diarrhea and constipation, which has been really worrying. It feels like a sharp, stabbing pain in my belly area. I feel tired all the time.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0221152",
+      "C0038045",
+      "C0009806",
+      "C0004095",
+      "C0037747",
+      "C0849970",
+      "C0011991"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "feel tired",
+      "diarrhea",
+      "constipation",
+      "pain"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0453543"
+    ],
+    "body_part_terms": [
+      "belly"
+    ]
+  },
+  "1117": {
+    "symptom_text": "I have trouble falling or staying asleep because of stomach ache. After using the restroom, I feel drained and lose my appetite. I constantly feel really anxious.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0238439",
+      "C0221512"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "stomach ache"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "1047": {
+    "symptom_text": "My throat often feels like it's on fire, especially after eating. I occasionally get an aftertaste that is sour or bitter and makes me feel nauseous.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0027497"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "nauseous"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C1280698",
+      "C0235234",
+      "C0031354",
+      "C0230069"
+    ],
+    "body_part_terms": [
+      "throat"
+    ]
+  },
+  "290": {
+    "symptom_text": "My back hurts, and I have rashes on my arms and armpits. The back of my eyeballs hurt a lot. I also have a mild fever, which is making us concerned about my health. ",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0872996",
+      "C0181637",
+      "C0085635",
+      "C0439227",
+      "C0018210",
+      "C0457243",
+      "C0035222",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "fever",
+      "hurt",
+      "rashes",
+      "arms"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C1968515",
+      "C3874006",
+      "C0457243",
+      "C0035222"
+    ],
+    "body_part_terms": [
+      "back",
+      "arms"
+    ]
+  },
+  "609": {
+    "symptom_text": "Hey Mom, Hey Dad, I've been feeling really exhausted lately and have had this persistent cough. My breathing has become shallow, and my fever is very high. I've also been coughing up a lot of thick, mucoid sputum",
+    "disease_label": "Bronchial Asthma",
+    "symptom_cuis": [
+      "C0872996",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0004096"
+    ],
+    "symptom_terms": [
+      "fever"
+    ],
+    "disease_terms": [
+      "Bronchial Asthma"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "410": {
+    "symptom_text": "I'm having problems breathing and have a very high fever. I'm perspiring a lot and experiencing extreme fatigue and chilly. My heart is racing, and I'm coughing up some brownish mucus.",
+    "disease_label": "Pneumonia",
+    "symptom_cuis": [
+      "C0872996",
+      "C3165508",
+      "C0015672",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0032285"
+    ],
+    "symptom_terms": [
+      "fever",
+      "fatigue"
+    ],
+    "disease_terms": [
+      "Pneumonia"
+    ],
+    "body_part_cuis": [
+      "C0087114",
+      "C0018837",
+      "C1123020",
+      "C0221500",
+      "C1510495",
+      "C0043137"
+    ],
+    "body_part_terms": [
+      "heart"
+    ]
+  },
+  "773": {
+    "symptom_text": "Back pain, a persistent cough, and numbness in my arms and legs have been bothering me. I've had trouble staying balanced and experiencing dizziness, and my neck hurts.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0457243",
+      "C0035222",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain",
+      "arms"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1281592",
+      "C1968515",
+      "C0457243",
+      "C0035222",
+      "C3874006",
+      "C0322988",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "arms",
+      "legs",
+      "neck"
+    ]
+  },
+  "118": {
+    "symptom_text": "I am experiencing constipation and stomach ache, which has been really difficult. The discomfort has gotten worse, and it is seriously interfering with my everyday life.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0948296",
+      "C0221152",
+      "C2364135",
+      "C0221512",
+      "C0234215",
+      "C0009806",
+      "C0238439"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "stomach ache",
+      "constipation",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C3714551",
+      "C1278920",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "stomach"
+    ]
+  },
+  "755": {
+    "symptom_text": "Pain typically, a coughing cough, and numbness in my arms and legs have been plaguing me. In addition, my neck hurts, and I've having trouble staying balanced and without getting woozy.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0457243",
+      "C0035222",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain",
+      "arms"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1281592",
+      "C0457243",
+      "C0035222",
+      "C0322988",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "arms",
+      "legs",
+      "neck"
+    ]
+  },
+  "139": {
+    "symptom_text": "I have lost my appetite and have noticed a significant weight loss. I have abdominal pain, especially in the area of my stomach and intestines. I am concerned about my health.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0000737",
+      "C0423651"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "abdominal pain"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C0038351",
+      "C0038354",
+      "C0154060",
+      "C0277525",
+      "C4266636",
+      "C5200941",
+      "C3714551",
+      "C1278920",
+      "C0021853",
+      "C0153943",
+      "C0872393",
+      "C0496905"
+    ],
+    "body_part_terms": [
+      "abdominal",
+      "stomach",
+      "intestines"
+    ]
+  },
+  "501": {
+    "symptom_text": "I've been feeling really weak in my muscles and my neck has been really stiff. My joints have been swelling up and I've been having a lot of stiffness when I move around. It's also been really painful to walk.",
+    "disease_label": "Arthritis",
+    "symptom_cuis": [
+      "C0030193",
+      "C0442519",
+      "C0038999",
+      "C0331285",
+      "C0004895"
+    ],
+    "disease_cuis": [
+      "C0003864"
+    ],
+    "symptom_terms": [
+      "weak",
+      "swelling",
+      "painful"
+    ],
+    "disease_terms": [
+      "Arthritis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0392905",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck",
+      "joints"
+    ]
+  },
+  "415": {
+    "symptom_text": "I've been feeling really sick with a high fever, shortness of breath, sweating, chills, and extreme fatigue. My heart rate is rapid, and I've been coughing up a lot of brownish sputum.",
+    "disease_label": "Pneumonia",
+    "symptom_cuis": [
+      "C0872996",
+      "C0085593",
+      "C0015672",
+      "C3165508",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0032285"
+    ],
+    "symptom_terms": [
+      "fever",
+      "chills",
+      "fatigue"
+    ],
+    "disease_terms": [
+      "Pneumonia"
+    ],
+    "body_part_cuis": [
+      "C0087114",
+      "C0018837",
+      "C1123020",
+      "C0221500",
+      "C1510495",
+      "C0043137"
+    ],
+    "body_part_terms": [
+      "heart"
+    ]
+  },
+  "805": {
+    "symptom_text": "I've been experiencing intense itching and nausea. I have lost weight and am also really exhausted. My skin has become yellow, and I have a severe fever. I have dark urine, and I've been having stomach pain.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0423584",
+      "C0205082",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C0037747",
+      "C0445319",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "fever",
+      "itching",
+      "nausea",
+      "severe",
+      "pain"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "375": {
+    "symptom_text": "My eyes are usually red and runny, and my nose is always stuffy. I've also been having difficulty breathing and my chest hurts. In addition, I can't smell anything and my muscles are quite painful.",
+    "disease_label": "Common Cold",
+    "symptom_cuis": [
+      "C1328252",
+      "C0030193",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0009443"
+    ],
+    "symptom_terms": [
+      "red",
+      "painful"
+    ],
+    "disease_terms": [
+      "Common Cold"
+    ],
+    "body_part_cuis": [
+      "C0445447",
+      "C0869679",
+      "C0817096",
+      "C0028432",
+      "C1278896",
+      "C0206138",
+      "C0332243",
+      "C0751485",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "eyes",
+      "nose",
+      "chest"
+    ]
+  },
+  "1182": {
+    "symptom_text": "My throat and mouth are dry. I've also been getting hungry more and more. I do, however, occasionally feel rather exhausted.",
+    "disease_label": "diabetes",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0011860",
+      "C0011849"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "diabetes",
+      "diabetes"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0230028",
+      "C0230069",
+      "C0087178",
+      "C0235234",
+      "C1278910",
+      "C1267547",
+      "C1280698"
+    ],
+    "body_part_terms": [
+      "throat",
+      "mouth"
+    ]
+  },
+  "1128": {
+    "symptom_text": "A sour, acidic taste is all over my mouth. Belching and burping are common in me. I have pressure or fullness in my upper abdomen for a few hours.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C1508499",
+      "C0267774",
+      "C0230028",
+      "C0087178",
+      "C1278910",
+      "C1267547",
+      "C0000726",
+      "C1281594"
+    ],
+    "body_part_terms": [
+      "mouth",
+      "abdomen"
+    ]
+  },
+  "774": {
+    "symptom_text": "Back pain, a dry cough, and stiffness in my arms and legs have been bothering me. I've had problems staying balanced and experience dizziness, and my neck hurts.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0457243",
+      "C0035222",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain",
+      "arms"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1281592",
+      "C1968515",
+      "C0457243",
+      "C0035222",
+      "C3874006",
+      "C0322988",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "arms",
+      "legs",
+      "neck"
+    ]
+  },
+  "1105": {
+    "symptom_text": "I have changes in my bowel movements, such as constipation and diarrhea. I have a loss of appetite and energy and often feel very fatigued",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0221152",
+      "C0015672",
+      "C0009806",
+      "C3165508",
+      "C0011991"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "constipation",
+      "diarrhea",
+      "fatigued"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "364": {
+    "symptom_text": "I've been sneezing a lot and feeling really tired and sick. There's also a lot of gross stuff coming out of my nose and my throat feels really scratchy. And my neck feels swollen too.",
+    "disease_label": "Common Cold",
+    "symptom_cuis": [
+      "C0577599",
+      "C0849970",
+      "C0035345",
+      "C0032385"
+    ],
+    "disease_cuis": [
+      "C0009443"
+    ],
+    "symptom_terms": [
+      "tired",
+      "swollen"
+    ],
+    "disease_terms": [
+      "Common Cold"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0028432",
+      "C1278896",
+      "C1281592",
+      "C0230069",
+      "C0235234",
+      "C1280698",
+      "C0869679",
+      "C0028429",
+      "C0027530",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "nose",
+      "throat",
+      "neck"
+    ]
+  },
+  "1173": {
+    "symptom_text": "My wound is healing slowly and at a slower rate. My hands and feet are numb and tingling at the same time.",
+    "disease_label": "diabetes",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0011860",
+      "C0011849"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "diabetes",
+      "diabetes"
+    ],
+    "body_part_cuis": [
+      "C0347981"
+    ],
+    "body_part_terms": [
+      "feet"
+    ]
+  },
+  "244": {
+    "symptom_text": "I've observed that the lesions on my face are healing slower and are more prone to infection. The lesions on my cheeks are huge, unpleasant to the touch, and incredibly difficult to treat. I can't seem to get these sores to go away.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0037284",
+      "C0085492"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "lesions"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C0001144",
+      "C0702166",
+      "C0349381",
+      "C1280001"
+    ],
+    "body_part_terms": [
+      "face",
+      "cheeks"
+    ]
+  },
+  "909": {
+    "symptom_text": "There is blood in my urine and I have a low fever. My head hurts almost all the time and I get very strong uncontrollable urges to pee. I have been having pain in lower back also ",
+    "disease_label": "urinary tract infection",
+    "symptom_cuis": [
+      "C0872996",
+      "C0037747",
+      "C0038045",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0042029"
+    ],
+    "symptom_terms": [
+      "fever",
+      "pain"
+    ],
+    "disease_terms": [
+      "urinary tract infection"
+    ],
+    "body_part_cuis": [
+      "C0325339",
+      "C1384611",
+      "C1968515",
+      "C3874006",
+      "C4319672"
+    ],
+    "body_part_terms": [
+      "head",
+      "back"
+    ]
+  },
+  "741": {
+    "symptom_text": "Along with impaired seeing, excessive eating, a sore neck, melancholy, impatience, and constant headaches, I've also been fighting heartburn, acid reflux, and indigestion.",
+    "disease_label": "Migraine",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0149931"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "Migraine"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck"
+    ]
+  },
+  "98": {
+    "symptom_text": "I am experiencing too many cramps in the last couple of days. I think something is not right. I believe there is a small bruise on my calves, but I am not sure about it.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0009938",
+      "C0270814",
+      "C0457243"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "cramps",
+      "bruise"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0002170"
+    ],
+    "body_part_terms": [
+      "calves"
+    ]
+  },
+  "80": {
+    "symptom_text": "The skin on my calves is itchy and inflamed, causing a lot of discomfort and difficulty sleeping at night. The blood vessels have started to protrude out, which is concerning.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0948296",
+      "C2364135",
+      "C0328099",
+      "C0033774",
+      "C0234215",
+      "C0333348",
+      "C0155169"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "inflamed",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0002170",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0425659",
+      "C0496955",
+      "C0005847",
+      "C1283786",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "skin",
+      "calves"
+    ]
+  },
+  "561": {
+    "symptom_text": "My skin has now developed a revolting rash. There are pus-filled pimples and blackheads everywhere. My skin has also been really sensitive.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C3539105",
+      "C0205700",
+      "C0017095",
+      "C0332324"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "rash",
+      "sensitive"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "953": {
+    "symptom_text": "I have a nasal congestion and blocked nose. Sometimes at night I have chest pain and tightness. I have also lost my sense of smell and taste",
+    "disease_label": "allergy",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C3539909",
+      "C0020517",
+      "C0002111"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "allergy",
+      "allergy",
+      "allergy"
+    ],
+    "body_part_cuis": [
+      "C0817096",
+      "C0028432",
+      "C1278896",
+      "C0206138",
+      "C0332243",
+      "C0869679",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "nose",
+      "chest"
+    ]
+  },
+  "842": {
+    "symptom_text": "I've been feeling really scratchy, dizzy, and worn out. In addition, I've lost weight and have a temperature. My urine is dark, and my skin has turned yellow. Additionally, I get stomach pain.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "588": {
+    "symptom_text": "I woke up today to find that I had a major rash all over my body. There are lots of pimples filled with pus and blackheads everywhere, and my skin has been scurrying a lot.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "rash"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "body",
+      "skin"
+    ]
+  },
+  "340": {
+    "symptom_text": "I've been itching and have rashy patches all over my skin recently. There are also some regions that don't appear to be the regular tone of my skin, and I've experienced some painful bumps.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C0030193"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "itching",
+      "painful"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "599": {
+    "symptom_text": "I've recently been dealing with an itching rash on my skin. It's covered in pus-filled pimples and blackheads. My skin has also been quite sensitive.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C0017095",
+      "C0205700",
+      "C0231530",
+      "C0033774",
+      "C3539105",
+      "C0332324"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "rash",
+      "itching",
+      "sensitive"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "24": {
+    "symptom_text": "My skin has a silvery film, particularly on my back, arms and scalp. This dusting is composed of tiny scales that easily peel off when scratched.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C1278997",
+      "C0036262",
+      "C1879985",
+      "C0036270",
+      "C0457243",
+      "C0035222",
+      "C0439818",
+      "C0024141",
+      "C1285019",
+      "C0039401",
+      "C0018870"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "arms",
+      "scalp",
+      "dusting",
+      "scales",
+      "peel"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C1278997",
+      "C1879985",
+      "C1123023",
+      "C1968515",
+      "C0036270",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0035222",
+      "C0178298",
+      "C0457243",
+      "C3874006",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "back",
+      "arms",
+      "scalp"
+    ]
+  },
+  "875": {
+    "symptom_text": "I've been experiencing a lot of scratching, chills, vomiting, and a fever. I also have a headache and am perspiring a lot. I've been terrible with nausea and soreness in my muscles.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0018681",
+      "C0423584",
+      "C0085593",
+      "C0423624",
+      "C0027497",
+      "C0375548",
+      "C0042963",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "chills",
+      "vomiting",
+      "headache",
+      "nausea"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "807": {
+    "symptom_text": "Strong itchiness and nausea have been bothering me. I have also lost weight and am really exhausted. I have a high fever, and my skin is becoming yellow. In addition to feeling stomach ache, my pee is black.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0872996",
+      "C0423584",
+      "C0027497",
+      "C0221512",
+      "C0238439",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "stomach ache",
+      "fever",
+      "nausea"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "309": {
+    "symptom_text": "On my arms and legs, I have a lot of red pimples and itchy skin. My skin also has a few odd-looking lesions. And occasionally there are bumps that are somewhat uncomfortable.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0037284",
+      "C0328099",
+      "C0457243",
+      "C0035222",
+      "C0033774",
+      "C1328252",
+      "C0085492",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "arms",
+      "red",
+      "lesions"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C0457243",
+      "C0035222",
+      "C1278993",
+      "C0178298",
+      "C0322988",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "arms",
+      "legs",
+      "skin"
+    ]
+  },
+  "292": {
+    "symptom_text": "As a result of my regular vomiting, I've lost my appetite. My muscles, joints and back constantly hurt. I am starting to have fever too. I am really worried and not sure what to do.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0872996",
+      "C0439227",
+      "C0375548",
+      "C0042963",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "fever",
+      "hurt",
+      "vomiting"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C0392905",
+      "C3874006",
+      "C1968515"
+    ],
+    "body_part_terms": [
+      "joints",
+      "back"
+    ]
+  },
+  "681": {
+    "symptom_text": "I have been feeling fine all day, but suddenly developed a headache, chest pain, and dizziness while out for a walk. It's been hard for me to focus and concentrate since then.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0423624",
+      "C0038045",
+      "C0018681",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "headache",
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "840": {
+    "symptom_text": "I've felt really scratchy, nauseated, and worn out. I also had a high fever and lost weight. Both my skin and my urine have become yellow. I've also been experiencing stomach pain.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0027497",
+      "C0037747",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "fever",
+      "nauseated",
+      "pain"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "356": {
+    "symptom_text": "I've been quite exhausted and ill. I'm sneezing nonstop and am quite cold. My head is throbbing, and I lack energy. Additionally, I have a very high fever and feel like I am on fire.",
+    "disease_label": "Common Cold",
+    "symptom_cuis": [
+      "C0872996",
+      "C1444773",
+      "C0419358",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0009443"
+    ],
+    "symptom_terms": [
+      "fever",
+      "throbbing"
+    ],
+    "disease_terms": [
+      "Common Cold"
+    ],
+    "body_part_cuis": [
+      "C0325339",
+      "C4319672",
+      "C1384611"
+    ],
+    "body_part_terms": [
+      "head"
+    ]
+  },
+  "1011": {
+    "symptom_text": "I have indigestion and heartburn. I frequently vomit everything I eat, and I have trouble swallowing food because it gets caught in my throat. My upper abdomen is bothering me.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0042965"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "vomit"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C1508499",
+      "C0267774",
+      "C0230069",
+      "C0235234",
+      "C0000726",
+      "C1280698",
+      "C1281594"
+    ],
+    "body_part_terms": [
+      "throat",
+      "abdomen"
+    ]
+  },
+  "253": {
+    "symptom_text": "I have been vomiting frequently and have lost my appetite as a result. My joints and back pain all the time.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0042963",
+      "C0038045",
+      "C0375548",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "vomiting",
+      "pain"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C0392905",
+      "C3874006",
+      "C1968515"
+    ],
+    "body_part_terms": [
+      "joints",
+      "back"
+    ]
+  },
+  "1119": {
+    "symptom_text": "I lose weight unintentionally and find it challenging to acquire weight. I use antacids to ease the pain and discomfort I experience. My mouth feels horrible.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0948296",
+      "C0038045",
+      "C2364135",
+      "C0234215",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "pain",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0087178",
+      "C1278910",
+      "C1267547",
+      "C0230028"
+    ],
+    "body_part_terms": [
+      "mouth"
+    ]
+  },
+  "846": {
+    "symptom_text": "I have been suffering from intense itching, vomiting, fatigue, and weight loss. My fever is high and my skin has turned yellow. My urine is dark and I have been experiencing abdominal pain",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0000737",
+      "C0872996",
+      "C3165508",
+      "C0231530",
+      "C0033774",
+      "C0015672",
+      "C0375548",
+      "C0423651",
+      "C0042963",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "abdominal pain",
+      "fever",
+      "itching",
+      "vomiting",
+      "fatigue"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C5200941",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "abdominal"
+    ]
+  },
+  "175": {
+    "symptom_text": "I have seen rashes on my skin, and it's difficult for me not to scratch. Also, I've had a high fever for several days. I'm not sure what's causing it.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0872996",
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "fever",
+      "rashes"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "173": {
+    "symptom_text": "I have swollen lymph nodes and red spots all over my body, and they are causing discomfort. I also have a mild fever and feel tired most of the time.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0872996",
+      "C1282718",
+      "C0948296",
+      "C2364135",
+      "C0229863",
+      "C4282165",
+      "C0234215",
+      "C0497156",
+      "C0004095",
+      "C0849970",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "swollen lymph nodes",
+      "feel tired",
+      "fever",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C1282718",
+      "C0024204",
+      "C1269047",
+      "C0229863",
+      "C0342276",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "lymph nodes",
+      "body"
+    ]
+  },
+  "144": {
+    "symptom_text": "I've had a high fever, particularly at night. It's been quite unpleasant. There is a little headache, as well as constipation and diarrhea. I don't feel like eating anything.",
+    "disease_label": "Typhoid",
+    "symptom_cuis": [
+      "C0872996",
+      "C0221152",
+      "C0018681",
+      "C0423624",
+      "C0009806",
+      "C0011991",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0041466"
+    ],
+    "symptom_terms": [
+      "fever",
+      "headache",
+      "constipation",
+      "diarrhea"
+    ],
+    "disease_terms": [
+      "Typhoid"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "575": {
+    "symptom_text": "I've recently developed a terrible rash on my skin. It's riddled with blackheads and pus-filled pimples. My skin has also been scurrying everywhere.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "rash"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "1022": {
+    "symptom_text": "Belching and burping are common in me. I often get chest pain that radiates to the back of my neck, my jaw, and my arm. In my chest, there is pressure and stress.",
+    "disease_label": "gastroesophageal reflux disease",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0017168"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0206138",
+      "C1968515",
+      "C0332243",
+      "C3874006",
+      "C0027530",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest",
+      "back",
+      "neck"
+    ]
+  },
+  "806": {
+    "symptom_text": "I've been throwing up and experiencing intense itching. Along with losing weight, I'm also really exhausted. My skin has become yellow, and my fever is really high. I've been having stomach pain and my pee is black.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0872996",
+      "C0038045",
+      "C0231530",
+      "C0033774",
+      "C0037747",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "fever",
+      "itching",
+      "pain"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "279": {
+    "symptom_text": "I have developed red spots on my arms and legs that are itchy and inflamed. I have been feeling nauseaus and have a constant urge to vomit. This is accomapanied by mild fever.",
+    "disease_label": "Dengue",
+    "symptom_cuis": [
+      "C0872996",
+      "C0328099",
+      "C0457243",
+      "C0035222",
+      "C0033774",
+      "C0333348",
+      "C0042965",
+      "C0155169",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0011311"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "fever",
+      "arms",
+      "inflamed",
+      "vomit"
+    ],
+    "disease_terms": [
+      "Dengue"
+    ],
+    "body_part_cuis": [
+      "C0322988",
+      "C0039128",
+      "C0457243",
+      "C0035222"
+    ],
+    "body_part_terms": [
+      "arms",
+      "legs"
+    ]
+  },
+  "799": {
+    "symptom_text": "Back pain, a productive cough, and muscle weakness have been bothering me. I have issues with dizziness and uneven balance, and my neck hurts.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C1968515",
+      "C3874006",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "neck"
+    ]
+  },
+  "783": {
+    "symptom_text": "I've been experiencing back pain, a dry cough, and muscle weakness. I've been experiencing neck pain, feeling lightheaded, and having trouble standing still.",
+    "disease_label": "Cervical spondylosis",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C1384641"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "Cervical spondylosis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C1968515",
+      "C3874006",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "back",
+      "neck"
+    ]
+  },
+  "227": {
+    "symptom_text": "I have a high fever and am really weak. My face has gotten sores. The blisters are itchy and painful. A yellow ooze frequently leaks from the wounds.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0872996",
+      "C0030193",
+      "C0328099",
+      "C0033774",
+      "C0331285",
+      "C0004895",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "fever",
+      "weak",
+      "painful"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C0001144",
+      "C0702166",
+      "C0349381"
+    ],
+    "body_part_terms": [
+      "face"
+    ]
+  },
+  "1110": {
+    "symptom_text": "Occasionally throughout the day or at night, I have burning in my upper abdomen. I get indigestion, heartburn, and frequent bouts of extreme nausea.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C1879338",
+      "C0423584",
+      "C0086644",
+      "C0027497",
+      "C0175627"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "burning",
+      "nausea"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0267774",
+      "C0000726",
+      "C1508499",
+      "C1281594"
+    ],
+    "body_part_terms": [
+      "abdomen"
+    ]
+  },
+  "666": {
+    "symptom_text": "I've been experiencing balance issues, chest pain, headaches, and pains. I've been having trouble focusing as well.",
+    "disease_label": "Hypertension",
+    "symptom_cuis": [
+      "C0038045",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0020538"
+    ],
+    "symptom_terms": [
+      "pain"
+    ],
+    "disease_terms": [
+      "Hypertension"
+    ],
+    "body_part_cuis": [
+      "C0206138",
+      "C0332243",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest"
+    ]
+  },
+  "938": {
+    "symptom_text": "I need to relieve myself regularly, but I can't seem to get my bladder to empty. On sometimes, I get intense, uncontrollable urges to urinate, along with dark or red urine.",
+    "disease_label": "urinary tract infection",
+    "symptom_cuis": [
+      "C1328252",
+      "C2657734",
+      "C0849970"
+    ],
+    "disease_cuis": [
+      "C0042029"
+    ],
+    "symptom_terms": [
+      "red"
+    ],
+    "disease_terms": [
+      "urinary tract infection"
+    ],
+    "body_part_cuis": [
+      "C1281573",
+      "C0412629",
+      "C0005682"
+    ],
+    "body_part_terms": [
+      "bladder"
+    ]
+  },
+  "825": {
+    "symptom_text": "I have been having severe itching, vomiting, and fatigue. I have also lost weight and have a high fever. My skin has turned yellow and my urine is dark. I am also experiencing abdominal pain.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0000737",
+      "C0872996",
+      "C3165508",
+      "C0205082",
+      "C0231530",
+      "C0033774",
+      "C0015672",
+      "C0375548",
+      "C0423651",
+      "C0042963",
+      "C0445319",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "abdominal pain",
+      "fever",
+      "severe",
+      "itching",
+      "vomiting",
+      "fatigue"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0205496",
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C5200941",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "abdominal"
+    ]
+  },
+  "303": {
+    "symptom_text": "I've had a rash that won't go away and a bothersome itching on my skin. In addition, I've seen some color-different areas and bumps that resemble knots or lumps on my skin.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0231530",
+      "C0033774",
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "rash",
+      "itching"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "320": {
+    "symptom_text": "Doctor, My skin is covered in an uncomfortable rash and has a few odd patches of skin that are a different colour. There are a few pimples on my skin that resemble little knots.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0205700",
+      "C0017095"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "rash"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "447": {
+    "symptom_text": "I have a lot of difficulty breathing. I don't feel well, and I'm perspiring a lot. My chest hurts, and I have a lot of mucus in my throat. I'm having trouble breathing, and the phlegm I'm coughing up has a strange hue.",
+    "disease_label": "Pneumonia",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0032285"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "Pneumonia"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0206138",
+      "C0230069",
+      "C0235234",
+      "C0332243",
+      "C1280698",
+      "C0817096"
+    ],
+    "body_part_terms": [
+      "chest",
+      "throat"
+    ]
+  },
+  "247": {
+    "symptom_text": "I've had rashes on my face. I'm developing little sores around my nose, and a yellow ooze is frequently oozing from them. The lesions have become even more painful.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0030193",
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C0037284",
+      "C0085492"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "rashes",
+      "lesions",
+      "painful"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C0028432",
+      "C1278896",
+      "C0702166",
+      "C0349381",
+      "C0001144",
+      "C0869679",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "face",
+      "nose"
+    ]
+  },
+  "1121": {
+    "symptom_text": "I feel bloated and uneasy at the same time. I've been losing weight, and I no longer like eating. I occasionally get bloody vomit and dark, tarry stools.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [
+      "C0042965"
+    ],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [
+      "vomit"
+    ],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "850": {
+    "symptom_text": "I've been experiencing severe itching, chills, vomiting, and a high fever. I'm also sweating a lot and have a headache. I feel nauseous and my muscles are really sore",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0018681",
+      "C0205082",
+      "C0085593",
+      "C0423624",
+      "C0027497",
+      "C0231530",
+      "C0033774",
+      "C0375548",
+      "C0042963",
+      "C0445319",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "severe",
+      "itching",
+      "chills",
+      "vomiting",
+      "headache",
+      "nauseous"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "729": {
+    "symptom_text": "Along with distorted eyesight, excessive appetite, a painful neck, melancholy, irritability, and regular headaches, I have also been experiencing acid reflux, indigestion, and regular headaches.",
+    "disease_label": "Migraine",
+    "symptom_cuis": [
+      "C0030193"
+    ],
+    "disease_cuis": [
+      "C0149931"
+    ],
+    "symptom_terms": [
+      "painful"
+    ],
+    "disease_terms": [
+      "Migraine"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0027530"
+    ],
+    "body_part_terms": [
+      "neck"
+    ]
+  },
+  "22": {
+    "symptom_text": "My skin is peeling, particularly on my knees, elbows, and scalp. This peeling is frequently accompanied by a stinging or burning feeling.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C0443313",
+      "C1278997",
+      "C1879985",
+      "C0548923",
+      "C0036270",
+      "C0596170",
+      "C1527305",
+      "C0441602"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "burning feeling",
+      "peeling",
+      "scalp",
+      "stinging"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C1278997",
+      "C1879985",
+      "C1123023",
+      "C0036270",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "scalp"
+    ]
+  },
+  "178": {
+    "symptom_text": "I have red spots on my arms and legs and itching them makes it difficult for me to sleep at night. I also have severe headaches and a mild fever.",
+    "disease_label": "Chicken pox",
+    "symptom_cuis": [
+      "C0872996",
+      "C0205082",
+      "C0457243",
+      "C0035222",
+      "C0231530",
+      "C0033774",
+      "C0445319",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0008049"
+    ],
+    "symptom_terms": [
+      "fever",
+      "arms",
+      "itching",
+      "severe"
+    ],
+    "disease_terms": [
+      "Chicken pox"
+    ],
+    "body_part_cuis": [
+      "C0322988",
+      "C0039128",
+      "C0457243",
+      "C0035222"
+    ],
+    "body_part_terms": [
+      "arms",
+      "legs"
+    ]
+  },
+  "53": {
+    "symptom_text": "I am overweight and have noticed that my legs are swollen and the blood vessels are visible. My legs have swollen and I can see a stream of swollen veins on my calves.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0205379",
+      "C0032385",
+      "C0497406",
+      "C0205398",
+      "C0555701",
+      "C0577599"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "overweight",
+      "swollen",
+      "visible"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0039128",
+      "C0002170",
+      "C0425659",
+      "C0322988",
+      "C0005847",
+      "C1283786"
+    ],
+    "body_part_terms": [
+      "blood vessels",
+      "legs",
+      "calves"
+    ]
+  },
+  "387": {
+    "symptom_text": "I've been quite exhausted and ill. My throat has been quite painful, and I've had a fairly nasty cough. I've got a lot of chills and a pretty high temperature. Just feeling extremely run down and weak",
+    "disease_label": "Common Cold",
+    "symptom_cuis": [
+      "C0030193",
+      "C0085593",
+      "C0331285",
+      "C0004895",
+      "C0008058"
+    ],
+    "disease_cuis": [
+      "C0009443"
+    ],
+    "symptom_terms": [
+      "painful",
+      "chills",
+      "weak"
+    ],
+    "disease_terms": [
+      "Common Cold"
+    ],
+    "body_part_cuis": [
+      "C1280698",
+      "C0235234",
+      "C0031354",
+      "C0230069"
+    ],
+    "body_part_terms": [
+      "throat"
+    ]
+  },
+  "32": {
+    "symptom_text": "I've observed that my skin is more sensitive now than it used to be. My skin has a silvery film, especially on my back and elbows.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C3539105",
+      "C0332324"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "sensitive"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C1968515",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C3874006",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "back"
+    ]
+  },
+  "586": {
+    "symptom_text": "I've recently been battling a pretty itchy rash on my skin. There are pus-filled pimples and blackheads all over it. My skin has also been scurring\u00a0a lot.",
+    "disease_label": "Acne",
+    "symptom_cuis": [
+      "C0033774",
+      "C0017095",
+      "C0205700",
+      "C0328099"
+    ],
+    "disease_cuis": [
+      "C0702166",
+      "C0001144"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "rash"
+    ],
+    "disease_terms": [
+      "Acne",
+      "Acne"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "56": {
+    "symptom_text": "Standing or walking for long periods of time causes a lot of pain in my legs. I get cramps upon doing physical activities. There are bruise marks on my legs too.",
+    "disease_label": "Varicose Veins",
+    "symptom_cuis": [
+      "C0038045",
+      "C0270814",
+      "C0457243",
+      "C0037747"
+    ],
+    "disease_cuis": [
+      "C0042345"
+    ],
+    "symptom_terms": [
+      "pain",
+      "cramps"
+    ],
+    "disease_terms": [
+      "Varicose Veins"
+    ],
+    "body_part_cuis": [
+      "C0322988",
+      "C0039128"
+    ],
+    "body_part_terms": [
+      "legs"
+    ]
+  },
+  "808": {
+    "symptom_text": "I've been experiencing terrible itching and nausea. I've lost weight and am also really exhausted. My skin has become yellow and I have a severe temperature. I have dark urine and stomach ache.",
+    "disease_label": "Jaundice",
+    "symptom_cuis": [
+      "C0423584",
+      "C0205082",
+      "C0027497",
+      "C0221512",
+      "C0231530",
+      "C0033774",
+      "C0445319",
+      "C0238439"
+    ],
+    "disease_cuis": [
+      "C0022346"
+    ],
+    "symptom_terms": [
+      "stomach ache",
+      "itching",
+      "nausea",
+      "severe"
+    ],
+    "disease_terms": [
+      "Jaundice"
+    ],
+    "body_part_cuis": [
+      "C0038351",
+      "C0038354",
+      "C1123023",
+      "C0154060",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C4266636",
+      "C0178298",
+      "C0277525",
+      "C3714551",
+      "C1278920",
+      "C0496955",
+      "C0153943",
+      "C0872393",
+      "C0496905",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "stomach"
+    ]
+  },
+  "48": {
+    "symptom_text": "I am starting to have rashes on my arms and neck. The rash often bleeds and hurts when I scratch it. I have also developed small dents in my nails, which is very strange.",
+    "disease_label": "Psoriasis",
+    "symptom_cuis": [
+      "C0017095",
+      "C0001416",
+      "C0181637",
+      "C0085635",
+      "C0018210",
+      "C0205700",
+      "C0457243",
+      "C0035222",
+      "C1390054",
+      "C0024205"
+    ],
+    "disease_cuis": [
+      "C0033860"
+    ],
+    "symptom_terms": [
+      "bleeds",
+      "dents",
+      "rash",
+      "rashes",
+      "arms"
+    ],
+    "disease_terms": [
+      "Psoriasis"
+    ],
+    "body_part_cuis": [
+      "C1281592",
+      "C0457243",
+      "C0035222",
+      "C3853310",
+      "C0037378",
+      "C0027530",
+      "C1050055"
+    ],
+    "body_part_terms": [
+      "arms",
+      "neck",
+      "nails"
+    ]
+  },
+  "1073": {
+    "symptom_text": "I have headaches and migraines, and I have been having difficulties sleeping. My entire body has been shaking and twitching. Sometimes I become lightheaded.",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [
+      "C0342276",
+      "C0326164"
+    ],
+    "body_part_terms": [
+      "body"
+    ]
+  },
+  "305": {
+    "symptom_text": "Recently, my skin has been quite itchy, and I have a rash all over my body. My skin also has a few spots where the hue is altered and some lumps and knot-like pimples.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0033774",
+      "C0017095",
+      "C0205700",
+      "C0328099"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "rash"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0342276",
+      "C0496955",
+      "C0326164",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin",
+      "body"
+    ]
+  },
+  "1059": {
+    "symptom_text": "I have experinenced significant weight gain and become very obese. I have changes in my appetite and cravings for different foods",
+    "disease_label": "drug reaction",
+    "symptom_cuis": [
+      "C0028754"
+    ],
+    "disease_cuis": [
+      "C0041755"
+    ],
+    "symptom_terms": [
+      "obese"
+    ],
+    "disease_terms": [
+      "drug reaction"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "1112": {
+    "symptom_text": "I have trouble swallowing, and I frequently feel like food is getting stuck in my throat. I feel bloated and belch constantly. I always get a sour taste in my mouth.",
+    "disease_label": "peptic ulcer disease",
+    "symptom_cuis": [],
+    "disease_cuis": [
+      "C0030920"
+    ],
+    "symptom_terms": [],
+    "disease_terms": [
+      "peptic ulcer disease"
+    ],
+    "body_part_cuis": [
+      "C0031354",
+      "C0230028",
+      "C0230069",
+      "C0087178",
+      "C0235234",
+      "C1278910",
+      "C1267547",
+      "C1280698"
+    ],
+    "body_part_terms": [
+      "throat",
+      "mouth"
+    ]
+  },
+  "323": {
+    "symptom_text": "A rash that appears to be developing throughout my skin has been accompanying my recent bouts of intense itching and discomfort. On my skin, I also have some dischromic spots and little lumps that seem to be appearing everywhere.",
+    "disease_label": "Fungal infection",
+    "symptom_cuis": [
+      "C0948296",
+      "C0017095",
+      "C2364135",
+      "C0205700",
+      "C0231530",
+      "C0033774",
+      "C0234215"
+    ],
+    "disease_cuis": [
+      "C0026946"
+    ],
+    "symptom_terms": [
+      "rash",
+      "itching",
+      "discomfort"
+    ],
+    "disease_terms": [
+      "Fungal infection"
+    ],
+    "body_part_cuis": [
+      "C1123023",
+      "C4520765",
+      "C1546781",
+      "C1278993",
+      "C0178298",
+      "C0496955",
+      "C0444099"
+    ],
+    "body_part_terms": [
+      "skin"
+    ]
+  },
+  "854": {
+    "symptom_text": "Along with my intense scratching, chills, nausea, and high fever, I've also been feeling really unwell. Along with my headache and excessive sweating, My muscles hurt a lot, and I feel queasy.",
+    "disease_label": "Malaria",
+    "symptom_cuis": [
+      "C0872996",
+      "C0018681",
+      "C0423584",
+      "C0439227",
+      "C0085593",
+      "C0027497",
+      "C0423624",
+      "C0008058",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0206255",
+      "C0024530"
+    ],
+    "symptom_terms": [
+      "fever",
+      "hurt",
+      "chills",
+      "nausea",
+      "headache"
+    ],
+    "disease_terms": [
+      "Malaria",
+      "Malaria"
+    ],
+    "body_part_cuis": [],
+    "body_part_terms": []
+  },
+  "216": {
+    "symptom_text": "I have a high fever every night and developed sores on my face, particularly near my nose. I have noticed that the sores are taking longer to heal and are more prone to infection.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0872996",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "fever"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C0028432",
+      "C1278896",
+      "C0702166",
+      "C0349381",
+      "C0001144",
+      "C0869679",
+      "C0028429",
+      "C0021547"
+    ],
+    "body_part_terms": [
+      "face",
+      "nose"
+    ]
+  },
+  "207": {
+    "symptom_text": "I am suffering from extreme fever and weakness. I have developed sores on my face. The sores itchy and uncomfortable. Often, a yellow colored ooze comes out of the sores.",
+    "disease_label": "Impetigo",
+    "symptom_cuis": [
+      "C0872996",
+      "C0033774",
+      "C0328099",
+      "C0034362"
+    ],
+    "disease_cuis": [
+      "C0021099"
+    ],
+    "symptom_terms": [
+      "itchy",
+      "fever"
+    ],
+    "disease_terms": [
+      "Impetigo"
+    ],
+    "body_part_cuis": [
+      "C0001144",
+      "C0702166",
+      "C0349381"
+    ],
+    "body_part_terms": [
+      "face"
+    ]
+  }
+}

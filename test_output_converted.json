@@ -1,0 +1,1 @@
+{"1": {"symptom_text": "Patient presents with fever and cough.", "disease_label": "Pneumonia", "paths": {"Path1": "Fever -> Inflammation -> Pneumonia"}, "labels": ["Pneumonia"]}}

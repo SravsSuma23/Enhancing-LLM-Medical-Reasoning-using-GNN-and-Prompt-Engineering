@@ -1,0 +1,94 @@
+Loading training data...
+Loading symptoms from: E:/DLprob/Disease_Paths/train_paths.json
+Loading KG paths from: E:/MIMIC_Models/k2_N8_H3_CLV4_CosinewBERT_stack26-09-25-00/train_output_converted.json
+Loaded and merged 561 records. Missing paths: 63
+Loading test data...
+Loading symptoms from: E:/DLprob/Disease_Paths/test_paths.json
+Loading KG paths from: E:/MIMIC_Models/k2_N8_H3_CLV4_CosinewBERT_stack26-09-25-00/test_output_converted.json
+Loaded and merged 10 records. Missing paths: 147
+
+Sample data structure:
+ID: 222
+Symptoms: developing sores face nose area sure causing sores face swollen tender touch burning sensation redne...
+Disease Label: Impetigo
+KG Paths preview: Available knowledge paths:
+- impetigo: impetigo -->self --> impetigo
+- Acute purulent inflammation, NOS: impetigo -->associated morphology of --> Acute purulent inflammation, NOS
+- Suppuration: impeti...
+
+================================================================================
+INITIALIZING LLM WITH ROBUST DOWNLOAD
+================================================================================
+Loading model: BioMistral/BioMistral-7B...
+Step 1: Ensuring model files are downloaded...
+Starting robust download for BioMistral/BioMistral-7B
+Download attempt 1/5
+Download attempt 1 failed: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\c7bff5c286b5cfc61ff8b84816e971eb5063b507' -> 'E:\\huggingface_cache\\models--BioMistral--BioMistral-7B\\snapshots\\9a11e1ffa817c211cbb52ee1fb312dc6b61b40a5\\.gitattributes'
+Waiting 30 seconds before retry...
+Download attempt 2/5
+Model successfully downloaded to: E:/huggingface_cache\models--BioMistral--BioMistral-7B\snapshots\9a11e1ffa817c211cbb52ee1fb312dc6b61b40a5
+Step 2: Loading tokenizer...
+CUDA detected. Loading model with 4-bit quantization...
+
+BitsAndBytesConfig Details:
+  - load_in_4bit: True
+  - bnb_4bit_quant_type: nf4
+  - bnb_4bit_compute_dtype: torch.float16
+  - bnb_4bit_use_double_quant: False
+
+Loading quantized model from local files...
+Error loading with auto device map: Some modules are dispatched on the CPU or the disk. Make sure you have enough GPU RAM to fit the quantized model. If you want to dispatch the model on the CPU or the disk while keeping these modules in 32-bit, you need to set `llm_int8_enable_fp32_cpu_offload=True` and pass a custom `device_map` to `from_pretrained`. Check https://huggingface.co/docs/transformers/main/en/main_classes/quantization#offload-between-cpu-and-gpu for more details. 
+Trying with specific device mapping...
+
+================================================================================
+PARAMETER ANALYSIS: 4-BIT QUANTIZED BioMistral-7B
+================================================================================
+Total Parameters: 3,752,071,168
+Total Parameters (Billions): 3.75B
+Model dtype: torch.float16
+
+Detailed Layer Information:
+Layer Name                                                   Shape                          Params          Dtype        Trainable
+------------------------------------------------------------------------------------------------------------------------
+model.embed_tokens.weight                                    torch.Size([32000, 4096])      131,072,000     torch.float16 True
+model.layers.0.self_attn.q_proj.weight                       torch.Size([8388608, 1])       8,388,608       torch.uint8  False
+model.layers.0.self_attn.k_proj.weight                       torch.Size([2097152, 1])       2,097,152       torch.uint8  False
+model.layers.0.self_attn.v_proj.weight                       torch.Size([2097152, 1])       2,097,152       torch.uint8  False
+model.layers.0.self_attn.o_proj.weight                       torch.Size([8388608, 1])       8,388,608       torch.uint8  False
+model.layers.0.mlp.gate_proj.weight                          torch.Size([29360128, 1])      29,360,128      torch.uint8  False
+model.layers.0.mlp.up_proj.weight                            torch.Size([29360128, 1])      29,360,128      torch.uint8  False
+model.layers.0.mlp.down_proj.weight                          torch.Size([29360128, 1])      29,360,128      torch.uint8  False
+model.layers.0.input_layernorm.weight                        torch.Size([4096])             4,096           torch.float16 True
+model.layers.0.post_attention_layernorm.weight               torch.Size([4096])             4,096           torch.float16 True
+model.layers.1.self_attn.q_proj.weight                       torch.Size([8388608, 1])       8,388,608       torch.uint8  False
+model.layers.1.self_attn.k_proj.weight                       torch.Size([2097152, 1])       2,097,152       torch.uint8  False
+model.layers.1.self_attn.v_proj.weight                       torch.Size([2097152, 1])       2,097,152       torch.uint8  False
+model.layers.1.self_attn.o_proj.weight                       torch.Size([8388608, 1])       8,388,608       torch.uint8  False
+model.layers.1.mlp.gate_proj.weight                          torch.Size([29360128, 1])      29,360,128      torch.uint8  False
+model.layers.1.mlp.up_proj.weight                            torch.Size([29360128, 1])      29,360,128      torch.uint8  False
+model.layers.1.mlp.down_proj.weight                          torch.Size([29360128, 1])      29,360,128      torch.uint8  False
+model.layers.1.input_layernorm.weight                        torch.Size([4096])             4,096           torch.float16 True
+model.layers.1.post_attention_layernorm.weight               torch.Size([4096])             4,096           torch.float16 True
+model.layers.2.self_attn.q_proj.weight                       torch.Size([8388608, 1])       8,388,608       torch.uint8  False
+... and 271 more layers
+
+Estimated Memory Usage: 7.50 GB
+Model loaded successfully.
+
+============================================================
+Processing initial prompt 1/3
+============================================================
+
+Starting chain for initial prompt: As a doctor, review the patient note and identify the primary diagnosis from the...
+
+--- Step 1/10 ---
+  Current prompt: As a doctor, review the patient note and identify the primary diagnosis from the...
+  Textual Gradient: PROMPT TEXTUAL GRADIENT - GENERAL GUIDELINES:...
+  New prompt: AS A DOCTOR, REVIEW THE PATIENT NOTE AND IDENTIFY THE PRIMARY DIAGNOSIS FROM THE...
+  Prompt too similar, retrying... (attempt 1/3)
+  Textual Gradient: 1. Specify the PATIENT case in the prompt, rather than a GENERIC prompt...
+  New prompt: As a doctor, review the patient’s case and identify the primary diagnosis from t...
+  Prompt too similar, retrying... (attempt 2/3)
+  Textual Gradient: 1. "Identify the primary diagnosis from the available disease categories. Consid...
+  New prompt: As a doctor, review the patient note and identify the primary diagnosis from the...
+  Calculating posterior for current prompt...
